@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <!-- late November dusk over Sapporo: pale blue-grey sky -->
+  <rect x="0" y="0" width="800" height="500" fill="#b7c8d8"/>
+  <!-- pale moon -->
+  <circle cx="120" cy="62" r="22" fill="#f5eeda" opacity="0.85"/>
+  <circle cx="120" cy="62" r="36" fill="#f5eeda" opacity="0.2"/>
+  <!-- drifting snow -->
+  <g fill="#ffffff" opacity="0.9">
+    <circle cx="60" cy="90" r="3"/>
+    <circle cx="210" cy="50" r="2.5"/>
+    <circle cx="330" cy="110" r="3"/>
+    <circle cx="470" cy="60" r="2.5"/>
+    <circle cx="600" cy="100" r="3"/>
+    <circle cx="720" cy="46" r="2.5"/>
+    <circle cx="760" cy="140" r="3"/>
+    <circle cx="150" cy="160" r="2.5"/>
+    <circle cx="540" cy="180" r="2.5"/>
+    <circle cx="680" cy="200" r="2.5"/>
+    <circle cx="250" cy="210" r="2.5"/>
+    <circle cx="40" cy="230" r="2.5"/>
+  </g>
+  <!-- distant office buildings behind the clock tower -->
+  <g fill="#8fa0b0" opacity="0.55">
+    <rect x="660" y="150" width="70" height="240"/>
+    <rect x="736" y="120" width="56" height="270"/>
+    <rect x="330" y="180" width="52" height="210"/>
+  </g>
+  <g fill="#f5e6a0" opacity="0.5">
+    <rect x="672" y="170" width="12" height="14"/>
+    <rect x="700" y="200" width="12" height="14"/>
+    <rect x="748" y="150" width="12" height="14"/>
+    <rect x="748" y="190" width="12" height="14"/>
+    <rect x="342" y="200" width="12" height="14"/>
+  </g>
+  <!-- snow ground -->
+  <rect x="0" y="390" width="800" height="110" fill="#eef3f6"/>
+  <g fill="#ffffff" opacity="0.8">
+    <ellipse cx="120" cy="430" rx="90" ry="12"/>
+    <ellipse cx="680" cy="415" rx="110" ry="12"/>
+    <ellipse cx="420" cy="480" rx="180" ry="14"/>
+  </g>
+  <!-- Sapporo Clock Tower -->
+  <g>
+    <!-- clock tower -->
+    <rect x="495" y="96" width="70" height="96" fill="#f4f1ea" stroke="#cfc8b8" stroke-width="2"/>
+    <!-- tower roof -->
+    <polygon points="486,98 530,60 574,98" fill="#a8442f" stroke="#8e3a28" stroke-width="2"/>
+    <!-- clock face -->
+    <circle cx="530" cy="144" r="27" fill="#ffffff" stroke="#333333" stroke-width="2"/>
+    <circle cx="530" cy="144" r="2.5" fill="#333333"/>
+    <line x1="530" y1="144" x2="530" y2="126" stroke="#333333" stroke-width="3" stroke-linecap="round"/>
+    <line x1="530" y1="144" x2="544" y2="150" stroke="#333333" stroke-width="3" stroke-linecap="round"/>
+    <!-- tower siding lines -->
+    <line x1="495" y1="120" x2="565" y2="120" stroke="#d8d2c4" stroke-width="1.5"/>
+    <line x1="495" y1="168" x2="565" y2="168" stroke="#d8d2c4" stroke-width="1.5"/>
+    <!-- main roof -->
+    <polygon points="382,246 530,168 678,246" fill="#a8442f" stroke="#8e3a28" stroke-width="2"/>
+    <!-- snow on roof edges -->
+    <polygon points="382,246 530,168 678,246 660,246 530,182 400,246" fill="#ffffff" opacity="0.9"/>
+    <!-- gable triangle -->
+    <polygon points="468,246 530,200 592,246" fill="#f4f1ea" stroke="#cfc8b8" stroke-width="2"/>
+    <!-- two red stars on the gable -->
+    <polygon points="505,210 506.9,215.4 512.6,215.5 508,219 509.7,224.5 505,221.2 500.3,224.5 502,219 497.4,215.5 503.1,215.4" fill="#a83226"/>
+    <polygon points="555,210 556.9,215.4 562.6,215.5 558,219 559.7,224.5 555,221.2 550.3,224.5 552,219 547.4,215.5 553.1,215.4" fill="#a83226"/>
+    <!-- main body -->
+    <rect x="400" y="246" width="260" height="144" fill="#f4f1ea" stroke="#cfc8b8" stroke-width="2"/>
+    <!-- siding lines -->
+    <line x1="400" y1="290" x2="660" y2="290" stroke="#e0dacf" stroke-width="1.5"/>
+    <line x1="400" y1="338" x2="660" y2="338" stroke="#e0dacf" stroke-width="1.5"/>
+    <!-- upper windows -->
+    <g>
+      <rect x="428" y="258" width="30" height="40" fill="#f5e6c4" stroke="#7a6a55" stroke-width="2"/>
+      <line x1="443" y1="258" x2="443" y2="298" stroke="#7a6a55" stroke-width="1.5"/>
+      <line x1="428" y1="278" x2="458" y2="278" stroke="#7a6a55" stroke-width="1.5"/>
+      <rect x="515" y="258" width="30" height="40" fill="#f5e6c4" stroke="#7a6a55" stroke-width="2"/>
+      <line x1="530" y1="258" x2="530" y2="298" stroke="#7a6a55" stroke-width="1.5"/>
+      <line x1="515" y1="278" x2="545" y2="278" stroke="#7a6a55" stroke-width="1.5"/>
+      <rect x="602" y="258" width="30" height="40" fill="#f5e6c4" stroke="#7a6a55" stroke-width="2"/>
+      <line x1="617" y1="258" x2="617" y2="298" stroke="#7a6a55" stroke-width="1.5"/>
+      <line x1="602" y1="278" x2="632" y2="278" stroke="#7a6a55" stroke-width="1.5"/>
+    </g>
+    <!-- entrance porch -->
+    <polygon points="500,330 560,330 572,348 488,348" fill="#a8442f" stroke="#8e3a28" stroke-width="2"/>
+    <rect x="518" y="348" width="24" height="42" fill="#5a4632"/>
+    <!-- lower windows -->
+    <g>
+      <rect x="428" y="350" width="30" height="40" fill="#f5e6c4" stroke="#7a6a55" stroke-width="2"/>
+      <line x1="443" y1="350" x2="443" y2="390" stroke="#7a6a55" stroke-width="1.5"/>
+      <line x1="428" y1="370" x2="458" y2="370" stroke="#7a6a55" stroke-width="1.5"/>
+      <rect x="602" y="350" width="30" height="40" fill="#f5e6c4" stroke="#7a6a55" stroke-width="2"/>
+      <line x1="617" y1="350" x2="617" y2="390" stroke="#7a6a55" stroke-width="1.5"/>
+      <line x1="602" y1="370" x2="632" y2="370" stroke="#7a6a55" stroke-width="1.5"/>
+    </g>
+  </g>
+  <!-- small lit illumination tree, right -->
+  <g>
+    <polygon points="724,392 700,330 748,330" fill="#2e6b4f"/>
+    <polygon points="724,352 706,306 742,306" fill="#35795a"/>
+    <polygon points="724,318 712,282 736,282" fill="#3d8766"/>
+    <rect x="720" y="392" width="8" height="10" fill="#5a4632"/>
+    <g fill="#f5c542">
+      <circle cx="716" cy="320" r="3"/>
+      <circle cx="730" cy="336" r="3"/>
+      <circle cx="712" cy="352" r="3"/>
+      <circle cx="736" cy="362" r="3"/>
+      <circle cx="722" cy="376" r="3"/>
+      <circle cx="708" cy="378" r="3"/>
+    </g>
+  </g>
+  <!-- paved path -->
+  <polygon points="180,500 300,500 270,395 210,395" fill="#cfc4b0"/>
+  <!-- wooden sign -->
+  <g>
+    <rect x="290" y="420" width="10" height="56" fill="#8a7a5e"/>
+    <rect x="238" y="398" width="120" height="30" fill="#e8e0d0" stroke="#8a7a5e" stroke-width="2"/>
+    <text x="298" y="419" font-family="Noto Sans CJK JP, sans-serif" font-size="13" fill="#222222" text-anchor="middle" font-weight="bold">札幌市時計台</text>
+  </g>
+  <!-- house character, standing on the path looking up at the clock tower -->
+  <g transform="translate(90,225) scale(0.45,0.45)">
+    <!-- legs -->
+    <line x1="140" y1="425" x2="140" y2="456" stroke="#5a4632" stroke-width="8" stroke-linecap="round"/>
+    <line x1="200" y1="425" x2="200" y2="456" stroke="#5a4632" stroke-width="8" stroke-linecap="round"/>
+    <!-- left arm down -->
+    <line x1="100" y1="355" x2="78" y2="386" stroke="#5a4632" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="75" cy="389" r="9" fill="#5a4632"/>
+    <!-- body -->
+    <rect x="98" y="288" width="150" height="140" fill="#a8d4ea" stroke="#7fb3d0" stroke-width="3"/>
+    <!-- roof -->
+    <polygon points="80,292 173,210 266,292" fill="#c9b8a3" stroke="#a89880" stroke-width="3"/>
+    <!-- chimney -->
+    <rect x="212" y="222" width="24" height="40" fill="#b0a090" stroke="#8f7f6d" stroke-width="2"/>
+    <!-- windows -->
+    <rect x="116" y="320" width="32" height="32" fill="#f5e6c4" stroke="#7fb3d0" stroke-width="2"/>
+    <rect x="192" y="320" width="32" height="32" fill="#f5e6c4" stroke="#7fb3d0" stroke-width="2"/>
+    <!-- door -->
+    <rect x="154" y="362" width="36" height="63" fill="#ffffff" stroke="#7fb3d0" stroke-width="2"/>
+    <circle cx="184" cy="394" r="3" fill="#7fb3d0"/>
+    <!-- face: dot eyes and smile above windows -->
+    <circle cx="134" cy="306" r="5" fill="#222222"/>
+    <circle cx="212" cy="306" r="5" fill="#222222"/>
+    <path d="M160 312 Q173 320 186 312" stroke="#222222" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <!-- right arm raised toward the clock tower -->
+    <line x1="248" y1="355" x2="296" y2="330" stroke="#7fb8d8" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="300" cy="328" r="10" fill="#7fb8d8"/>
+  </g>
+</svg>
