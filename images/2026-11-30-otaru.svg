@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <!-- late November dusk over Otaru canal: pale blue-grey sky -->
+  <rect x="0" y="0" width="800" height="500" fill="#aebfd2"/>
+  <!-- pale moon -->
+  <circle cx="660" cy="58" r="20" fill="#f5eeda" opacity="0.85"/>
+  <circle cx="660" cy="58" r="34" fill="#f5eeda" opacity="0.2"/>
+  <!-- distant mountains across the bay -->
+  <polygon points="0,210 120,150 240,205 360,140 480,200 620,155 800,205 800,260 0,260" fill="#7d90a5" opacity="0.6"/>
+  <!-- snow on the far shore -->
+  <polygon points="0,258 800,258 800,270 0,270" fill="#eef3f6" opacity="0.8"/>
+  <!-- canal water -->
+  <rect x="0" y="270" width="800" height="130" fill="#5d8296"/>
+  <!-- reflections of warehouse and lamps on the water -->
+  <g opacity="0.45">
+    <rect x="60" y="272" width="180" height="10" fill="#8a7f70"/>
+    <rect x="90" y="292" width="120" height="8" fill="#f5c542"/>
+    <rect x="560" y="272" width="90" height="10" fill="#8a7f70"/>
+    <rect x="600" y="292" width="50" height="8" fill="#f5c542"/>
+    <rect x="330" y="300" width="140" height="7" fill="#eef3f6"/>
+  </g>
+  <g fill="#eef3f6" opacity="0.5">
+    <ellipse cx="180" cy="330" rx="90" ry="6"/>
+    <ellipse cx="520" cy="350" rx="120" ry="6"/>
+    <ellipse cx="700" cy="320" rx="70" ry="5"/>
+  </g>
+  <!-- far stone embankment -->
+  <rect x="0" y="258" width="800" height="14" fill="#8d8578"/>
+  <!-- near promenade -->
+  <rect x="0" y="400" width="800" height="100" fill="#b9b0a0"/>
+  <g fill="#a89e8d">
+    <rect x="40" y="420" width="60" height="6"/>
+    <rect x="180" y="440" width="70" height="6"/>
+    <rect x="420" y="425" width="60" height="6"/>
+    <rect x="600" y="445" width="80" height="6"/>
+  </g>
+  <!-- stone warehouse (left), wooden-frame stone style, standing on the far bank -->
+  <g>
+    <rect x="48" y="150" width="220" height="108" fill="#8a7f70" stroke="#6e6558" stroke-width="2"/>
+    <!-- stone courses -->
+    <line x1="48" y1="178" x2="268" y2="178" stroke="#6e6558" stroke-width="1.5"/>
+    <line x1="48" y1="206" x2="268" y2="206" stroke="#6e6558" stroke-width="1.5"/>
+    <line x1="48" y1="234" x2="268" y2="234" stroke="#6e6558" stroke-width="1.5"/>
+    <line x1="120" y1="150" x2="120" y2="258" stroke="#6e6558" stroke-width="1.5"/>
+    <line x1="196" y1="150" x2="196" y2="258" stroke="#6e6558" stroke-width="1.5"/>
+    <!-- blue roof -->
+    <polygon points="36,152 158,102 280,152" fill="#3f6d8e" stroke="#2f5470" stroke-width="2"/>
+    <!-- snow on roof -->
+    <polygon points="36,152 158,102 280,152 262,152 158,116 54,152" fill="#ffffff" opacity="0.9"/>
+    <!-- windows, warm light -->
+    <rect x="76" y="168" width="26" height="30" fill="#f5e6c4" stroke="#5a4632" stroke-width="2"/>
+    <rect x="150" y="168" width="26" height="30" fill="#f5e6c4" stroke="#5a4632" stroke-width="2"/>
+    <rect x="224" y="168" width="26" height="30" fill="#f5e6c4" stroke="#5a4632" stroke-width="2"/>
+    <!-- warehouse door -->
+    <rect x="146" y="218" width="34" height="40" fill="#5a4632"/>
+    <!-- white sign board -->
+    <rect x="66" y="222" width="64" height="22" fill="#f4f1ea" stroke="#6e6558" stroke-width="1.5"/>
+    <text x="98" y="238" font-family="Noto Sans CJK JP, sans-serif" font-size="12" fill="#222222" text-anchor="middle" font-weight="bold">小樽運河</text>
+  </g>
+  <!-- second warehouse, red-brown, behind -->
+  <g>
+    <rect x="300" y="180" width="150" height="78" fill="#8e5a4a" stroke="#6e453a" stroke-width="2"/>
+    <polygon points="292,182 375,148 458,182" fill="#5a4632" stroke="#46362a" stroke-width="2"/>
+    <rect x="330" y="200" width="22" height="28" fill="#f5e6c4" stroke="#5a4632" stroke-width="2"/>
+    <rect x="392" y="200" width="22" height="28" fill="#f5e6c4" stroke="#5a4632" stroke-width="2"/>
+  </g>
+  <!-- gas lamp on the promenade -->
+  <g>
+    <circle cx="520" cy="330" r="26" fill="#f5c542" opacity="0.25"/>
+    <line x1="520" y1="330" x2="520" y2="440" stroke="#222222" stroke-width="5" stroke-linecap="round"/>
+    <rect x="508" y="306" width="24" height="30" rx="4" fill="#222222"/>
+    <rect x="512" y="311" width="16" height="20" fill="#f5c542"/>
+    <polygon points="505,306 535,306 530,296 510,296" fill="#222222"/>
+    <rect x="505" y="438" width="30" height="8" fill="#222222"/>
+  </g>
+  <!-- second gas lamp, smaller, far -->
+  <g>
+    <circle cx="748" cy="352" r="18" fill="#f5c542" opacity="0.25"/>
+    <line x1="748" y1="352" x2="748" y2="430" stroke="#222222" stroke-width="4" stroke-linecap="round"/>
+    <rect x="739" y="334" width="18" height="22" rx="3" fill="#222222"/>
+    <rect x="742" y="338" width="12" height="14" fill="#f5c542"/>
+  </g>
+  <!-- light snow -->
+  <g fill="#ffffff" opacity="0.9">
+    <circle cx="80" cy="80" r="3"/>
+    <circle cx="240" cy="60" r="2.5"/>
+    <circle cx="400" cy="90" r="3"/>
+    <circle cx="560" cy="70" r="2.5"/>
+    <circle cx="740" cy="110" r="3"/>
+    <circle cx="320" cy="140" r="2.5"/>
+    <circle cx="480" cy="150" r="2.5"/>
+    <circle cx="640" cy="190" r="2.5"/>
+  </g>
+  <!-- house character, standing on the promenade looking at the canal -->
+  <g transform="translate(560,235) scale(0.42,0.42)">
+    <!-- legs -->
+    <line x1="140" y1="425" x2="140" y2="456" stroke="#5a4632" stroke-width="8" stroke-linecap="round"/>
+    <line x1="200" y1="425" x2="200" y2="456" stroke="#5a4632" stroke-width="8" stroke-linecap="round"/>
+    <!-- left arm down -->
+    <line x1="100" y1="355" x2="78" y2="386" stroke="#5a4632" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="75" cy="389" r="9" fill="#5a4632"/>
+    <!-- body -->
+    <rect x="98" y="288" width="150" height="140" fill="#a8d4ea" stroke="#7fb3d0" stroke-width="3"/>
+    <!-- roof -->
+    <polygon points="80,292 173,210 266,292" fill="#c9b8a3" stroke="#a89880" stroke-width="3"/>
+    <!-- chimney -->
+    <rect x="212" y="222" width="24" height="40" fill="#b0a090" stroke="#8f7f6d" stroke-width="2"/>
+    <!-- windows -->
+    <rect x="116" y="320" width="32" height="32" fill="#f5e6c4" stroke="#7fb3d0" stroke-width="2"/>
+    <rect x="192" y="320" width="32" height="32" fill="#f5e6c4" stroke="#7fb3d0" stroke-width="2"/>
+    <!-- door -->
+    <rect x="154" y="362" width="36" height="63" fill="#ffffff" stroke="#7fb3d0" stroke-width="2"/>
+    <circle cx="184" cy="394" r="3" fill="#7fb3d0"/>
+    <!-- face: dot eyes and smile above windows -->
+    <circle cx="134" cy="306" r="5" fill="#222222"/>
+    <circle cx="212" cy="306" r="5" fill="#222222"/>
+    <path d="M160 312 Q173 320 186 312" stroke="#222222" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <!-- right arm raised toward the canal -->
+    <line x1="248" y1="355" x2="296" y2="330" stroke="#7fb8d8" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="300" cy="328" r="10" fill="#7fb8d8"/>
+  </g>
+</svg>
