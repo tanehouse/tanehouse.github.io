@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620">
+  <rect width="1000" height="620" fill="#f6ead8"/>
+  <!-- evening sky: soft moon -->
+  <circle cx="860" cy="90" r="46" fill="#fdf3c9"/>
+  <circle cx="845" cy="78" r="10" fill="#f0dfa0"/>
+  <circle cx="875" cy="100" r="7" fill="#f0dfa0"/>
+  <!-- ground -->
+  <rect x="0" y="470" width="1000" height="150" fill="#d9c9a3"/>
+  <rect x="0" y="470" width="1000" height="10" fill="#c9b489"/>
+  <!-- grass tufts -->
+  <path d="M120 470 q6 -18 12 0 q6 -14 12 0" fill="none" stroke="#8aa864" stroke-width="5" stroke-linecap="round"/>
+  <path d="M880 470 q6 -18 12 0 q6 -14 12 0" fill="none" stroke="#8aa864" stroke-width="5" stroke-linecap="round"/>
+  <!-- cat wheel: big ring leaning on a base, right side -->
+  <g>
+    <rect x="700" y="500" width="180" height="16" rx="6" fill="#b08a5a"/>
+    <rect x="716" y="470" width="14" height="34" fill="#8a6a42"/>
+    <rect x="850" y="470" width="14" height="34" fill="#8a6a42"/>
+    <circle cx="790" cy="330" r="140" fill="none" stroke="#c9a06a" stroke-width="34"/>
+    <circle cx="790" cy="330" r="140" fill="none" stroke="#a87f4e" stroke-width="34" stroke-dasharray="10 26" opacity="0.55"/>
+    <circle cx="790" cy="330" r="10" fill="#8a6a42"/>
+    <!-- small wheels under the ring -->
+    <circle cx="700" cy="486" r="14" fill="#5a5a5a"/>
+    <circle cx="880" cy="486" r="14" fill="#5a5a5a"/>
+  </g>
+  <!-- house character: light blue walls -->
+  <g>
+    <!-- body -->
+    <rect x="130" y="250" width="360" height="220" rx="8" fill="#a8d0e6"/>
+    <!-- roof -->
+    <path d="M100 260 L310 150 L520 260 Z" fill="#5b7fa6"/>
+    <path d="M100 260 L310 150 L520 260" fill="none" stroke="#4a6b8a" stroke-width="6" stroke-linejoin="round"/>
+    <!-- chimney -->
+    <rect x="420" y="150" width="44" height="70" fill="#c98d7a"/>
+    <rect x="414" y="142" width="56" height="14" rx="4" fill="#a86a5c"/>
+    <!-- door -->
+    <rect x="270" y="360" width="80" height="110" rx="6" fill="#7a5a3a"/>
+    <circle cx="338" cy="420" r="6" fill="#f4d35e"/>
+    <!-- windows -->
+    <rect x="170" y="300" width="70" height="70" rx="6" fill="#fdf3c9" stroke="#5b7fa6" stroke-width="5"/>
+    <line x1="205" y1="300" x2="205" y2="370" stroke="#5b7fa6" stroke-width="4"/>
+    <line x1="170" y1="335" x2="240" y2="335" stroke="#5b7fa6" stroke-width="4"/>
+    <rect x="380" y="300" width="70" height="70" rx="6" fill="#fdf3c9" stroke="#5b7fa6" stroke-width="5"/>
+    <line x1="415" y1="300" x2="415" y2="370" stroke="#5b7fa6" stroke-width="4"/>
+    <line x1="380" y1="335" x2="450" y2="335" stroke="#5b7fa6" stroke-width="4"/>
+    <!-- face on the wall -->
+    <circle cx="280" cy="300" r="9" fill="#333"/>
+    <circle cx="340" cy="300" r="9" fill="#333"/>
+    <path d="M285 322 q25 18 50 0" fill="none" stroke="#333" stroke-width="5" stroke-linecap="round"/>
+    <!-- cheeks -->
+    <circle cx="252" cy="318" r="10" fill="#f2a0a0" opacity="0.7"/>
+    <circle cx="368" cy="318" r="10" fill="#f2a0a0" opacity="0.7"/>
+    <!-- arms: one pointing toward the wheel -->
+    <path d="M490 380 q70 10 110 -30" fill="none" stroke="#7fa8c9" stroke-width="16" stroke-linecap="round"/>
+    <circle cx="606" cy="346" r="12" fill="#7fa8c9"/>
+  </g>
+  <!-- Mike the calico cat, sitting by her empty bowl -->
+  <g>
+    <!-- body -->
+    <ellipse cx="600" cy="520" rx="62" ry="52" fill="#f5f0e6"/>
+    <!-- orange patch on body -->
+    <path d="M560 480 q30 -18 55 2 q-8 34 -40 34 q-22 -8 -15 -36" fill="#e8a34c"/>
+    <!-- dark patch on back -->
+    <path d="M610 478 q28 4 34 30 q-16 16 -36 8 q-8 -22 2 -38" fill="#5a4a3a"/>
+    <!-- head -->
+    <circle cx="600" cy="440" r="42" fill="#f5f0e6"/>
+    <!-- ears -->
+    <path d="M566 412 L560 376 L592 398 Z" fill="#f5f0e6"/>
+    <path d="M634 412 L640 376 L608 398 Z" fill="#f5f0e6"/>
+    <path d="M568 406 L564 384 L584 396 Z" fill="#e8a34c"/>
+    <!-- orange patch over one eye -->
+    <path d="M600 400 q28 -4 36 18 q-10 22 -34 18 q-12 -16 -2 -36" fill="#e8a34c"/>
+    <!-- eyes -->
+    <circle cx="584" cy="438" r="6" fill="#333"/>
+    <circle cx="616" cy="438" r="6" fill="#333"/>
+    <!-- nose and mouth -->
+    <path d="M596 452 L604 452 L600 458 Z" fill="#d97b7b"/>
+    <path d="M600 458 q-8 8 -16 4 M600 458 q8 8 16 4" fill="none" stroke="#999" stroke-width="3" stroke-linecap="round"/>
+    <!-- whiskers -->
+    <line x1="566" y1="452" x2="540" y2="446" stroke="#bbb" stroke-width="2" stroke-linecap="round"/>
+    <line x1="566" y1="458" x2="542" y2="460" stroke="#bbb" stroke-width="2" stroke-linecap="round"/>
+    <line x1="634" y1="452" x2="660" y2="446" stroke="#bbb" stroke-width="2" stroke-linecap="round"/>
+    <line x1="634" y1="458" x2="658" y2="460" stroke="#bbb" stroke-width="2" stroke-linecap="round"/>
+    <!-- tail curled around -->
+    <path d="M656 540 q40 6 34 -26" fill="none" stroke="#e8a34c" stroke-width="16" stroke-linecap="round"/>
+    <!-- paws -->
+    <ellipse cx="572" cy="566" rx="16" ry="8" fill="#f5f0e6"/>
+    <ellipse cx="628" cy="566" rx="16" ry="8" fill="#f5f0e6"/>
+  </g>
+  <!-- empty food bowl -->
+  <g>
+    <path d="M520 560 h90 l-12 26 a10 10 0 0 1 -10 8 h-46 a10 10 0 0 1 -10 -8 Z" fill="#4a7ba6"/>
+    <ellipse cx="565" cy="560" rx="45" ry="8" fill="#6a9ac2"/>
+    <ellipse cx="565" cy="560" rx="34" ry="5" fill="#dcebf5"/>
+  </g>
+  <!-- small sparkle: bowl is empty and clean -->
+  <path d="M640 520 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4 Z" fill="#f4d35e"/>
+</svg>
