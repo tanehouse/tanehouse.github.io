@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <!-- Winter sky over the Utasai beech forest -->
+  <rect x="0" y="0" width="800" height="500" fill="#d6dee6"/>
+  <!-- low December sun, pale -->
+  <circle cx="120" cy="80" r="30" fill="#f5e9c8" opacity="0.8"/>
+  <circle cx="120" cy="80" r="42" fill="#f5e9c8" opacity="0.22"/>
+  <!-- snowflakes drifting -->
+  <g fill="#ffffff" opacity="0.9">
+    <circle cx="90" cy="150" r="4"/>
+    <circle cx="210" cy="110" r="3"/>
+    <circle cx="330" cy="170" r="4"/>
+    <circle cx="470" cy="90" r="3"/>
+    <circle cx="690" cy="130" r="4"/>
+    <circle cx="760" cy="210" r="3"/>
+    <circle cx="560" cy="60" r="3"/>
+    <circle cx="40" cy="240" r="3"/>
+  </g>
+  <!-- distant beech trunks, pale grey-white -->
+  <g stroke="#9a938a" stroke-width="2" fill="#e6e2d9">
+    <rect x="330" y="150" width="16" height="280" rx="4"/>
+    <rect x="430" y="130" width="14" height="300" rx="4"/>
+    <rect x="700" y="140" width="15" height="290" rx="4"/>
+  </g>
+  <!-- bare branches on distant trunks -->
+  <g stroke="#8f887e" stroke-width="2.5" fill="none" stroke-linecap="round">
+    <path d="M338 160 L310 120 L296 96"/>
+    <path d="M338 170 L368 128 L384 100"/>
+    <path d="M437 140 L410 100 L398 76"/>
+    <path d="M437 150 L466 110 L482 84"/>
+    <path d="M707 150 L680 112 L666 88"/>
+    <path d="M707 160 L736 122 L750 96"/>
+  </g>
+  <!-- snow field -->
+  <rect x="0" y="420" width="800" height="80" fill="#f4f8fb"/>
+  <ellipse cx="620" cy="442" rx="180" ry="13" fill="#ffffff"/>
+  <ellipse cx="180" cy="472" rx="150" ry="11" fill="#ffffff"/>
+  <ellipse cx="420" cy="462" rx="120" ry="10" fill="#ffffff" opacity="0.8"/>
+  <!-- fallen beech leaves peeking through the snow -->
+  <g fill="#a67c52">
+    <ellipse cx="360" cy="448" rx="7" ry="3.5" transform="rotate(-18 360 448)"/>
+    <ellipse cx="392" cy="460" rx="6" ry="3" transform="rotate(24 392 460)"/>
+    <ellipse cx="470" cy="452" rx="7" ry="3.5" transform="rotate(10 470 452)"/>
+    <ellipse cx="640" cy="466" rx="6" ry="3" transform="rotate(-30 640 466)"/>
+    <ellipse cx="250" cy="470" rx="6" ry="3" transform="rotate(15 250 470)"/>
+  </g>
+  <!-- big beech trunk, right of the house, grey-white bark -->
+  <g>
+    <rect x="560" y="120" width="34" height="310" rx="6" fill="#e9e5dc" stroke="#8f887e" stroke-width="2.5"/>
+    <!-- lichen patches on the bark -->
+    <ellipse cx="572" cy="220" rx="7" ry="12" fill="#b9c4a8" opacity="0.7"/>
+    <ellipse cx="586" cy="300" rx="6" ry="10" fill="#b9c4a8" opacity="0.6"/>
+    <ellipse cx="574" cy="360" rx="5" ry="8" fill="#c9c2b2" opacity="0.8"/>
+    <!-- bare branches spreading up -->
+    <g stroke="#8f887e" stroke-width="3" fill="none" stroke-linecap="round">
+      <path d="M577 130 L548 82 L532 58"/>
+      <path d="M577 136 L608 86 L626 60"/>
+      <path d="M577 158 L550 122 L538 100"/>
+      <path d="M577 166 L610 126 L626 104"/>
+      <path d="M577 192 L554 162"/>
+      <path d="M577 204 L604 172"/>
+      <path d="M548 82 L534 66"/>
+      <path d="M608 86 L622 70"/>
+    </g>
+    <!-- a little snow resting on branch tips -->
+    <ellipse cx="532" cy="58" rx="8" ry="3.5" fill="#ffffff"/>
+    <ellipse cx="626" cy="60" rx="8" ry="3.5" fill="#ffffff"/>
+  </g>
+  <!-- wooden sign: Utasai beech forest -->
+  <g>
+    <rect x="452" y="392" width="8" height="46" fill="#6e5b45"/>
+    <rect x="420" y="356" width="76" height="38" rx="4" fill="#8a6f4d" stroke="#5d4a35" stroke-width="2"/>
+    <text x="458" y="381" font-family="Noto Sans CJK JP, sans-serif" font-size="15" fill="#fdf6e3" text-anchor="middle" font-weight="bold">歌才ブナ林</text>
+  </g>
+  <!-- house character, standing among the beeches, looking up at the big tree -->
+  <g transform="translate(60,228) scale(0.55,0.55)">
+    <!-- legs -->
+    <line x1="140" y1="425" x2="140" y2="456" stroke="#5a4632" stroke-width="8" stroke-linecap="round"/>
+    <line x1="200" y1="425" x2="200" y2="456" stroke="#5a4632" stroke-width="8" stroke-linecap="round"/>
+    <!-- left arm down -->
+    <line x1="100" y1="355" x2="78" y2="386" stroke="#5a4632" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="75" cy="389" r="9" fill="#5a4632"/>
+    <!-- body -->
+    <rect x="98" y="288" width="150" height="140" fill="#a8d4ea" stroke="#7fb3d0" stroke-width="3"/>
+    <!-- roof -->
+    <polygon points="80,292 173,210 266,292" fill="#c9b8a3" stroke="#a89880" stroke-width="3"/>
+    <!-- snow on the roof -->
+    <polygon points="80,292 173,210 266,292 258,292 173,228 88,292" fill="#ffffff" opacity="0.85"/>
+    <!-- chimney -->
+    <rect x="212" y="222" width="24" height="40" fill="#b0a090" stroke="#8f7f6d" stroke-width="2"/>
+    <!-- windows -->
+    <rect x="116" y="320" width="32" height="32" fill="#f5e6c4" stroke="#7fb3d0" stroke-width="2"/>
+    <rect x="192" y="320" width="32" height="32" fill="#f5e6c4" stroke="#7fb3d0" stroke-width="2"/>
+    <!-- door -->
+    <rect x="154" y="362" width="36" height="63" fill="#ffffff" stroke="#7fb3d0" stroke-width="2"/>
+    <circle cx="184" cy="394" r="3" fill="#7fb3d0"/>
+    <!-- face: dot eyes and smile above windows -->
+    <circle cx="134" cy="306" r="5" fill="#222222"/>
+    <circle cx="212" cy="306" r="5" fill="#222222"/>
+    <path d="M160 312 Q173 320 186 312" stroke="#222222" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <!-- right arm raised toward the big beech -->
+    <line x1="248" y1="355" x2="296" y2="330" stroke="#7fb8d8" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="300" cy="328" r="10" fill="#7fb8d8"/>
+  </g>
+</svg>
