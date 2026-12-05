@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <!-- winter sky -->
+  <rect x="0" y="0" width="800" height="310" fill="#dcebf5"/>
+  <!-- snow dots -->
+  <g fill="#ffffff">
+    <circle cx="80" cy="60" r="4"/>
+    <circle cx="180" cy="110" r="3"/>
+    <circle cx="300" cy="50" r="4"/>
+    <circle cx="420" cy="90" r="3"/>
+    <circle cx="640" cy="60" r="4"/>
+    <circle cx="740" cy="120" r="3"/>
+    <circle cx="120" cy="180" r="3"/>
+    <circle cx="360" cy="150" r="3"/>
+  </g>
+  <!-- distant hills on the left -->
+  <polygon points="0,300 120,248 240,300" fill="#8ba0b0"/>
+  <!-- sea (Uchiura Bay) -->
+  <rect x="0" y="300" width="800" height="32" fill="#a9c6d8"/>
+  <g stroke="#8fb0c4" stroke-width="2">
+    <line x1="40" y1="314" x2="180" y2="314"/>
+    <line x1="260" y1="322" x2="380" y2="322"/>
+  </g>
+  <!-- Mt. Komagatake -->
+  <polygon points="380,332 470,190 510,225 560,150 600,205 650,175 700,240 770,332" fill="#707e8f"/>
+  <!-- snow cap on the summit -->
+  <polygon points="540,172 560,150 578,168 600,205 585,198 568,186 552,188" fill="#ffffff"/>
+  <polygon points="650,175 662,192 640,196" fill="#ffffff"/>
+  <polygon points="470,190 482,206 458,208" fill="#ffffff"/>
+  <!-- station platform -->
+  <rect x="0" y="332" width="800" height="168" fill="#a8adb3"/>
+  <rect x="0" y="332" width="800" height="10" fill="#c2c7cc"/>
+  <!-- yellow safety line -->
+  <rect x="0" y="352" width="800" height="7" fill="#e8c832"/>
+  <!-- station sign: Mori -->
+  <g>
+    <rect x="700" y="240" width="8" height="96" fill="#5a4632"/>
+    <rect x="652" y="192" width="104" height="52" rx="4" fill="#ffffff" stroke="#4a7ba6" stroke-width="3"/>
+    <text x="704" y="230" font-family="Noto Sans CJK JP, sans-serif" font-size="30" fill="#4a7ba6" text-anchor="middle" font-weight="bold">森</text>
+  </g>
+  <!-- house character, looking up at Komagatake, holding an ikameshi box -->
+  <g transform="translate(40,110) scale(0.8,0.8)">
+    <!-- legs -->
+    <line x1="140" y1="425" x2="140" y2="456" stroke="#5a4632" stroke-width="8" stroke-linecap="round"/>
+    <line x1="200" y1="425" x2="200" y2="456" stroke="#5a4632" stroke-width="8" stroke-linecap="round"/>
+    <!-- left arm down -->
+    <line x1="100" y1="355" x2="78" y2="386" stroke="#5a4632" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="75" cy="389" r="9" fill="#5a4632"/>
+    <!-- body -->
+    <rect x="98" y="288" width="150" height="140" fill="#a8d4ea" stroke="#7fb3d0" stroke-width="3"/>
+    <!-- roof -->
+    <polygon points="80,292 173,210 266,292" fill="#c9b8a3" stroke="#a89880" stroke-width="3"/>
+    <!-- chimney -->
+    <rect x="212" y="222" width="24" height="40" fill="#b0a090" stroke="#8f7f6d" stroke-width="2"/>
+    <!-- windows -->
+    <rect x="116" y="320" width="32" height="32" fill="#f5e6c4" stroke="#7fb3d0" stroke-width="2"/>
+    <rect x="192" y="320" width="32" height="32" fill="#f5e6c4" stroke="#7fb3d0" stroke-width="2"/>
+    <!-- door -->
+    <rect x="154" y="362" width="36" height="63" fill="#ffffff" stroke="#7fb3d0" stroke-width="2"/>
+    <circle cx="184" cy="394" r="3" fill="#7fb3d0"/>
+    <!-- face: dot eyes and smile above windows -->
+    <circle cx="134" cy="306" r="5" fill="#222222"/>
+    <circle cx="212" cy="306" r="5" fill="#222222"/>
+    <path d="M160 312 Q173 320 186 312" stroke="#222222" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <!-- right arm raised toward Komagatake -->
+    <line x1="248" y1="355" x2="296" y2="330" stroke="#7fb8d8" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="300" cy="328" r="10" fill="#7fb8d8"/>
+  </g>
+  <!-- ikameshi bento box held in front of the house -->
+  <g>
+    <rect x="128" y="424" width="130" height="36" rx="4" fill="#ffffff" stroke="#8a939c" stroke-width="2"/>
+    <rect x="128" y="424" width="130" height="8" rx="4" fill="#e8e2d4"/>
+    <!-- two small squid stuffed with rice -->
+    <ellipse cx="168" cy="443" rx="24" ry="10" fill="#7a4a2e"/>
+    <ellipse cx="168" cy="443" rx="15" ry="5" fill="#e8ddc0"/>
+    <ellipse cx="220" cy="443" rx="24" ry="10" fill="#7a4a2e"/>
+    <ellipse cx="220" cy="443" rx="15" ry="5" fill="#e8ddc0"/>
+  </g>
+</svg>
