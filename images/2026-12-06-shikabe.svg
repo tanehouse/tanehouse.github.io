@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <!-- winter sky -->
+  <rect x="0" y="0" width="800" height="310" fill="#dcebf5"/>
+  <!-- snow dots -->
+  <g fill="#ffffff">
+    <circle cx="60" cy="50" r="4"/>
+    <circle cx="200" cy="90" r="3"/>
+    <circle cx="330" cy="45" r="4"/>
+    <circle cx="700" cy="70" r="3"/>
+    <circle cx="760" cy="140" r="4"/>
+    <circle cx="120" cy="160" r="3"/>
+  </g>
+  <!-- Mt. Komagatake, seen from the park -->
+  <polygon points="10,310 90,205 130,248 185,185 235,248 285,310" fill="#707e8f"/>
+  <polygon points="168,205 185,185 200,200 215,222 195,214 178,216" fill="#ffffff"/>
+  <polygon points="90,205 102,220 78,222" fill="#ffffff"/>
+  <!-- park ground -->
+  <rect x="0" y="310" width="800" height="190" fill="#d5cfc2"/>
+  <!-- rock amphitheatre of the geyser -->
+  <polygon points="400,320 420,180 470,140 560,120 660,130 720,170 745,320" fill="#9a938a"/>
+  <polygon points="470,140 560,120 580,200 500,220" fill="#a8a099"/>
+  <polygon points="660,130 720,170 700,260 640,240" fill="#8a8378"/>
+  <!-- viewing windows in the rock wall -->
+  <g fill="#2c3e50" stroke="#e8e2d4" stroke-width="2">
+    <rect x="440" y="210" width="26" height="34"/>
+    <rect x="500" y="180" width="22" height="28"/>
+    <rect x="660" y="190" width="26" height="34"/>
+    <rect x="700" y="230" width="20" height="26"/>
+  </g>
+  <!-- geyser column -->
+  <polygon points="545,332 552,150 568,150 575,332" fill="#f4fbff" stroke="#cfe4ef" stroke-width="2"/>
+  <!-- steam around the top -->
+  <g fill="#ffffff" opacity="0.85">
+    <ellipse cx="560" cy="128" rx="62" ry="24"/>
+    <ellipse cx="515" cy="108" rx="34" ry="16"/>
+    <ellipse cx="605" cy="102" rx="36" ry="16"/>
+    <ellipse cx="560" cy="88" rx="26" ry="13"/>
+  </g>
+  <!-- disc lid and its poles -->
+  <ellipse cx="560" cy="146" rx="56" ry="10" fill="#c9a86a" stroke="#a8854a" stroke-width="2"/>
+  <line x1="508" y1="150" x2="498" y2="330" stroke="#8a7a5a" stroke-width="4"/>
+  <line x1="612" y1="150" x2="622" y2="330" stroke="#8a7a5a" stroke-width="4"/>
+  <!-- spray droplets -->
+  <g fill="#eaf6fc">
+    <circle cx="520" cy="180" r="4"/>
+    <circle cx="600" cy="200" r="4"/>
+    <circle cx="535" cy="240" r="3"/>
+    <circle cx="595" cy="260" r="3"/>
+  </g>
+  <!-- rocky basin -->
+  <g fill="#8a8378">
+    <ellipse cx="500" cy="336" rx="26" ry="10"/>
+    <ellipse cx="560" cy="340" rx="30" ry="11"/>
+    <ellipse cx="625" cy="336" rx="24" ry="10"/>
+    <ellipse cx="530" cy="348" rx="20" ry="8"/>
+    <ellipse cx="595" cy="348" rx="20" ry="8"/>
+  </g>
+  <!-- rope fence in front of the basin -->
+  <g stroke="#6b5a44" stroke-width="4" stroke-linecap="round">
+    <line x1="430" y1="352" x2="430" y2="392"/>
+    <line x1="520" y1="352" x2="520" y2="392"/>
+    <line x1="610" y1="352" x2="610" y2="392"/>
+    <line x1="700" y1="352" x2="700" y2="392"/>
+  </g>
+  <path d="M430 362 Q475 376 520 362 Q565 376 610 362 Q655 376 700 362" stroke="#e8e2d4" stroke-width="3" fill="none"/>
+  <!-- foot bath: back rim -->
+  <rect x="80" y="390" width="240" height="12" fill="#6b4e33"/>
+  <!-- house character, sitting on the bath rim, feet in the water, looking up at the geyser -->
+  <g transform="translate(60,120) scale(0.62,0.62)">
+    <!-- legs -->
+    <line x1="140" y1="425" x2="140" y2="456" stroke="#5a4632" stroke-width="8" stroke-linecap="round"/>
+    <line x1="200" y1="425" x2="200" y2="456" stroke="#5a4632" stroke-width="8" stroke-linecap="round"/>
+    <!-- left arm down -->
+    <line x1="100" y1="355" x2="78" y2="386" stroke="#5a4632" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="75" cy="389" r="9" fill="#5a4632"/>
+    <!-- body -->
+    <rect x="98" y="288" width="150" height="140" fill="#a8d4ea" stroke="#7fb3d0" stroke-width="3"/>
+    <!-- roof -->
+    <polygon points="80,292 173,210 266,292" fill="#c9b8a3" stroke="#a89880" stroke-width="3"/>
+    <!-- chimney -->
+    <rect x="212" y="222" width="24" height="40" fill="#b0a090" stroke="#8f7f6d" stroke-width="2"/>
+    <!-- windows -->
+    <rect x="116" y="320" width="32" height="32" fill="#f5e6c4" stroke="#7fb3d0" stroke-width="2"/>
+    <rect x="192" y="320" width="32" height="32" fill="#f5e6c4" stroke="#7fb3d0" stroke-width="2"/>
+    <!-- door -->
+    <rect x="154" y="362" width="36" height="63" fill="#ffffff" stroke="#7fb3d0" stroke-width="2"/>
+    <circle cx="184" cy="394" r="3" fill="#7fb3d0"/>
+    <!-- face: dot eyes and smile above windows -->
+    <circle cx="134" cy="306" r="5" fill="#222222"/>
+    <circle cx="212" cy="306" r="5" fill="#222222"/>
+    <path d="M160 312 Q173 320 186 312" stroke="#222222" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <!-- right arm raised toward the geyser -->
+    <line x1="248" y1="355" x2="296" y2="330" stroke="#7fb8d8" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="300" cy="328" r="10" fill="#7fb8d8"/>
+  </g>
+  <!-- foot bath water -->
+  <rect x="90" y="398" width="220" height="14" fill="#bfe0ea"/>
+  <!-- foot bath front wall -->
+  <rect x="80" y="412" width="240" height="58" fill="#8a6a4a" stroke="#6b4e33" stroke-width="2"/>
+  <line x1="80" y1="432" x2="320" y2="432" stroke="#6b4e33" stroke-width="2"/>
+  <!-- steam curls above the foot bath -->
+  <g stroke="#ffffff" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.9">
+    <path d="M272 388 Q282 372 272 358 Q262 344 274 332"/>
+    <path d="M302 388 Q312 374 302 360 Q292 348 304 336"/>
+  </g>
+  <!-- wooden sign -->
+  <g>
+    <rect x="348" y="420" width="10" height="52" fill="#5a4632"/>
+    <rect x="330" y="392" width="96" height="34" rx="4" fill="#f5e6c4" stroke="#8a7a5a" stroke-width="2"/>
+    <text x="378" y="415" font-family="Noto Sans CJK JP, sans-serif" font-size="15" fill="#5a4632" text-anchor="middle">しかべ間歇泉</text>
+  </g>
+</svg>
