@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620">
+  <rect width="1000" height="620" fill="#dfe8ee"/>
+  <!-- cloudy sky: soft grey clouds -->
+  <ellipse cx="180" cy="90" rx="120" ry="34" fill="#f2f4f5"/>
+  <ellipse cx="250" cy="70" rx="90" ry="28" fill="#f7f8f9"/>
+  <ellipse cx="700" cy="70" rx="130" ry="32" fill="#f2f4f5"/>
+  <ellipse cx="780" cy="52" rx="90" ry="26" fill="#f7f8f9"/>
+  <ellipse cx="480" cy="120" rx="100" ry="26" fill="#eef1f2"/>
+  <!-- distant mountain (Komagatake silhouette, faint) -->
+  <path d="M60 470 L240 320 L420 470 Z" fill="#b9cdd9"/>
+  <path d="M240 320 L272 352 L208 352 Z" fill="#f5f0e6"/>
+  <!-- ground -->
+  <rect x="0" y="470" width="1000" height="150" fill="#9aa88a"/>
+  <rect x="0" y="470" width="1000" height="10" fill="#8a9878"/>
+  <!-- grass tufts -->
+  <path d="M60 470 q6 -18 12 0 q6 -14 12 0" fill="none" stroke="#6d8a5c" stroke-width="5" stroke-linecap="round"/>
+  <path d="M940 470 q6 -18 12 0 q6 -14 12 0" fill="none" stroke="#6d8a5c" stroke-width="5" stroke-linecap="round"/>
+  <!-- geyser pool -->
+  <ellipse cx="700" cy="500" rx="170" ry="34" fill="#7fa8c9"/>
+  <ellipse cx="700" cy="496" rx="140" ry="26" fill="#a8d0e6"/>
+  <!-- geyser water column -->
+  <path d="M668 490 q-14 -120 6 -210 q10 -44 26 -44 q16 0 26 44 q20 90 6 210 q-16 14 -32 14 q-16 0 -32 -14 Z" fill="#cfe8f5"/>
+  <path d="M686 470 q-8 -90 4 -160 q5 -30 10 -30 q5 0 10 30 q12 70 4 160 q-8 10 -14 10 q-6 0 -14 -10 Z" fill="#eaf6fc"/>
+  <!-- droplets flying off -->
+  <circle cx="640" cy="300" r="7" fill="#cfe8f5"/>
+  <circle cx="762" cy="330" r="6" fill="#cfe8f5"/>
+  <circle cx="700" cy="210" r="6" fill="#cfe8f5"/>
+  <circle cx="736" cy="250" r="5" fill="#cfe8f5"/>
+  <!-- steam puffs -->
+  <circle cx="660" cy="180" r="26" fill="#ffffff" opacity="0.85"/>
+  <circle cx="700" cy="150" r="32" fill="#ffffff" opacity="0.85"/>
+  <circle cx="744" cy="182" r="24" fill="#ffffff" opacity="0.85"/>
+  <!-- small stones around the pool -->
+  <ellipse cx="520" cy="516" rx="20" ry="10" fill="#8a94a0"/>
+  <ellipse cx="880" cy="520" rx="22" ry="11" fill="#8a94a0"/>
+  <ellipse cx="560" cy="528" rx="14" ry="8" fill="#7a8492"/>
+  <!-- house character: light blue walls, watching the geyser -->
+  <g>
+    <rect x="110" y="300" width="260" height="170" rx="8" fill="#a8d0e6"/>
+    <path d="M90 308 L240 210 L390 308 Z" fill="#5b7fa6"/>
+    <path d="M90 308 L240 210 L390 308" fill="none" stroke="#4a6b8a" stroke-width="6" stroke-linejoin="round"/>
+    <rect x="300" y="216" width="34" height="52" fill="#c98d7a"/>
+    <rect x="295" y="210" width="44" height="12" rx="4" fill="#a86a5c"/>
+    <!-- door -->
+    <rect x="205" y="380" width="70" height="90" rx="6" fill="#7a5a3a"/>
+    <circle cx="264" cy="428" r="5" fill="#f4d35e"/>
+    <!-- windows -->
+    <rect x="140" y="330" width="56" height="56" rx="6" fill="#eaf4fa" stroke="#5b7fa6" stroke-width="5"/>
+    <line x1="168" y1="330" x2="168" y2="386" stroke="#5b7fa6" stroke-width="4"/>
+    <line x1="140" y1="358" x2="196" y2="358" stroke="#5b7fa6" stroke-width="4"/>
+    <rect x="290" y="330" width="56" height="56" rx="6" fill="#eaf4fa" stroke="#5b7fa6" stroke-width="5"/>
+    <line x1="318" y1="330" x2="318" y2="386" stroke="#5b7fa6" stroke-width="4"/>
+    <line x1="290" y1="358" x2="346" y2="358" stroke="#5b7fa6" stroke-width="4"/>
+    <!-- face on the wall, looking up at the geyser -->
+    <circle cx="222" cy="322" r="8" fill="#333"/>
+    <circle cx="262" cy="322" r="8" fill="#333"/>
+    <path d="M226 342 q14 12 28 0" fill="none" stroke="#333" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="202" cy="338" r="9" fill="#f2a0a0" opacity="0.7"/>
+    <circle cx="282" cy="338" r="9" fill="#f2a0a0" opacity="0.7"/>
+    <!-- arm raised toward the geyser -->
+    <path d="M370 400 q40 -10 58 -34" fill="none" stroke="#7fa8c9" stroke-width="14" stroke-linecap="round"/>
+    <circle cx="432" cy="362" r="11" fill="#7fa8c9"/>
+  </g>
+  <!-- Mike the calico cat, sitting and watching the steam -->
+  <g transform="translate(-120,10)">
+    <ellipse cx="620" cy="520" rx="56" ry="46" fill="#f5f0e6"/>
+    <path d="M584 484 q26 -16 48 2 q-7 30 -35 30 q-19 -7 -13 -32" fill="#e8a34c"/>
+    <path d="M626 482 q24 4 30 26 q-14 14 -31 7 q-7 -19 1 -33" fill="#5a4a3a"/>
+    <circle cx="620" cy="446" r="38" fill="#f5f0e6"/>
+    <path d="M590 420 L584 388 L612 406 Z" fill="#f5f0e6"/>
+    <path d="M650 420 L656 388 L628 406 Z" fill="#f5f0e6"/>
+    <path d="M592 414 L588 394 L606 404 Z" fill="#e8a34c"/>
+    <path d="M620 410 q24 -4 31 15 q-9 19 -29 15 q-10 -14 -2 -30" fill="#e8a34c"/>
+    <circle cx="606" cy="444" r="5" fill="#333"/>
+    <circle cx="634" cy="444" r="5" fill="#333"/>
+    <path d="M616 456 L624 456 L620 461 Z" fill="#d97b7b"/>
+    <path d="M620 461 q-7 7 -14 3 M620 461 q7 7 14 3" fill="none" stroke="#999" stroke-width="3" stroke-linecap="round"/>
+    <line x1="590" y1="456" x2="568" y2="450" stroke="#bbb" stroke-width="2" stroke-linecap="round"/>
+    <line x1="590" y1="462" x2="570" y2="464" stroke="#bbb" stroke-width="2" stroke-linecap="round"/>
+    <line x1="650" y1="456" x2="672" y2="450" stroke="#bbb" stroke-width="2" stroke-linecap="round"/>
+    <line x1="650" y1="462" x2="670" y2="464" stroke="#bbb" stroke-width="2" stroke-linecap="round"/>
+    <path d="M670 538 q36 5 30 -23" fill="none" stroke="#e8a34c" stroke-width="14" stroke-linecap="round"/>
+    <ellipse cx="596" cy="560" rx="14" ry="7" fill="#f5f0e6"/>
+    <ellipse cx="644" cy="560" rx="14" ry="7" fill="#f5f0e6"/>
+  </g>
+</svg>
