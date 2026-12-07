@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <!-- winter sky -->
+  <rect x="0" y="0" width="800" height="310" fill="#dcebf5"/>
+  <!-- snow dots -->
+  <g fill="#ffffff">
+    <circle cx="60" cy="50" r="4"/>
+    <circle cx="200" cy="90" r="3"/>
+    <circle cx="330" cy="45" r="4"/>
+    <circle cx="700" cy="70" r="3"/>
+    <circle cx="760" cy="140" r="4"/>
+    <circle cx="120" cy="160" r="3"/>
+    <circle cx="480" cy="60" r="3"/>
+  </g>
+  <!-- Mt. Komagatake, snow-capped, broken cone -->
+  <polygon points="380,310 470,205 505,240 545,175 580,215 615,160 650,205 700,240 790,310" fill="#707e8f"/>
+  <polygon points="545,175 580,215 560,222 545,205 530,220 515,200" fill="#ffffff"/>
+  <polygon points="615,160 650,205 632,210 620,192 605,200" fill="#ffffff"/>
+  <polygon points="470,205 505,240 488,244 472,224" fill="#ffffff"/>
+  <!-- lake -->
+  <rect x="0" y="310" width="800" height="120" fill="#b8d4e2"/>
+  <!-- faint reflection of the mountain -->
+  <polygon points="470,312 545,312 615,312 660,312 600,330 520,330" fill="#9db9c9" opacity="0.55"/>
+  <!-- islands with snow-dusted trees -->
+  <g>
+    <ellipse cx="140" cy="362" rx="95" ry="20" fill="#55705a"/>
+    <ellipse cx="140" cy="352" rx="70" ry="10" fill="#ffffff" opacity="0.75"/>
+    <polygon points="110,352 122,318 134,352" fill="#3d5a44"/>
+    <polygon points="150,352 162,322 174,352" fill="#3d5a44"/>
+    <polygon points="122,318 122,330 110,330" fill="#ffffff" opacity="0.8"/>
+  </g>
+  <g>
+    <ellipse cx="665" cy="378" rx="110" ry="22" fill="#55705a"/>
+    <ellipse cx="665" cy="368" rx="80" ry="10" fill="#ffffff" opacity="0.75"/>
+    <polygon points="630,368 644,330 658,368" fill="#3d5a44"/>
+    <polygon points="672,368 686,336 700,368" fill="#3d5a44"/>
+  </g>
+  <g>
+    <ellipse cx="255" cy="392" rx="55" ry="12" fill="#5d7a60"/>
+    <ellipse cx="255" cy="386" rx="38" ry="6" fill="#ffffff" opacity="0.7"/>
+    <polygon points="240,386 250,360 260,386" fill="#3d5a44"/>
+  </g>
+  <!-- white arched bridge (Kogetsu-bashi style) -->
+  <path d="M300,408 Q430,318 560,408" stroke="#ffffff" stroke-width="16" fill="none" stroke-linecap="round"/>
+  <path d="M300,408 Q430,318 560,408" stroke="#d7e5ee" stroke-width="16" fill="none" stroke-linecap="round" opacity="0.35"/>
+  <!-- bridge railing -->
+  <path d="M300,398 Q430,308 560,398" stroke="#ffffff" stroke-width="4" fill="none"/>
+  <g stroke="#ffffff" stroke-width="3">
+    <line x1="330" y1="386" x2="330" y2="372"/>
+    <line x1="380" y1="362" x2="380" y2="348"/>
+    <line x1="430" y1="352" x2="430" y2="338"/>
+    <line x1="480" y1="362" x2="480" y2="348"/>
+    <line x1="530" y1="386" x2="530" y2="372"/>
+  </g>
+  <!-- house character, standing on the bridge, looking at Komagatake -->
+  <g transform="translate(344,132) scale(0.5,0.5)">
+    <!-- legs -->
+    <line x1="140" y1="425" x2="140" y2="456" stroke="#5a4632" stroke-width="8" stroke-linecap="round"/>
+    <line x1="200" y1="425" x2="200" y2="456" stroke="#5a4632" stroke-width="8" stroke-linecap="round"/>
+    <!-- left arm down -->
+    <line x1="100" y1="355" x2="78" y2="386" stroke="#5a4632" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="75" cy="389" r="9" fill="#5a4632"/>
+    <!-- body -->
+    <rect x="98" y="288" width="150" height="140" fill="#a8d4ea" stroke="#7fb3d0" stroke-width="3"/>
+    <!-- roof -->
+    <polygon points="80,292 173,210 266,292" fill="#c9b8a3" stroke="#a89880" stroke-width="3"/>
+    <!-- chimney -->
+    <rect x="212" y="222" width="24" height="40" fill="#b0a090" stroke="#8f7f6d" stroke-width="2"/>
+    <!-- windows -->
+    <rect x="116" y="320" width="32" height="32" fill="#f5e6c4" stroke="#7fb3d0" stroke-width="2"/>
+    <rect x="192" y="320" width="32" height="32" fill="#f5e6c4" stroke="#7fb3d0" stroke-width="2"/>
+    <!-- door -->
+    <rect x="154" y="362" width="36" height="63" fill="#ffffff" stroke="#7fb3d0" stroke-width="2"/>
+    <circle cx="184" cy="394" r="3" fill="#7fb3d0"/>
+    <!-- face: dot eyes and smile above windows -->
+    <circle cx="134" cy="306" r="5" fill="#222222"/>
+    <circle cx="212" cy="306" r="5" fill="#222222"/>
+    <path d="M160 312 Q173 320 186 312" stroke="#222222" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <!-- right arm raised toward Komagatake -->
+    <line x1="248" y1="355" x2="296" y2="330" stroke="#7fb8d8" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="300" cy="328" r="10" fill="#7fb8d8"/>
+  </g>
+  <!-- snow-covered lakeshore in the foreground -->
+  <rect x="0" y="430" width="800" height="70" fill="#eef3f6"/>
+  <path d="M0,430 Q200,424 400,430 Q600,436 800,430 L800,500 L0,500 Z" fill="#e6edf2"/>
+  <!-- footprints on the snow -->
+  <g fill="#c9d6de">
+    <ellipse cx="180" cy="462" rx="7" ry="4"/>
+    <ellipse cx="210" cy="472" rx="7" ry="4"/>
+    <ellipse cx="240" cy="462" rx="7" ry="4"/>
+    <ellipse cx="270" cy="472" rx="7" ry="4"/>
+  </g>
+  <!-- bare tree on the shore -->
+  <g stroke="#5a4632" stroke-width="5" stroke-linecap="round" fill="none">
+    <line x1="700" y1="470" x2="700" y2="410"/>
+    <line x1="700" y1="440" x2="668" y2="418"/>
+    <line x1="700" y1="430" x2="730" y2="408"/>
+    <line x1="700" y1="420" x2="682" y2="398"/>
+  </g>
+  <!-- wooden sign -->
+  <g>
+    <rect x="84" y="448" width="10" height="40" fill="#5a4632"/>
+    <rect x="36" y="420" width="106" height="32" rx="4" fill="#f5e6c4" stroke="#8a7a5a" stroke-width="2"/>
+    <text x="89" y="442" font-family="Noto Sans CJK JP, sans-serif" font-size="15" fill="#5a4632" text-anchor="middle">大沼公園</text>
+  </g>
+</svg>
