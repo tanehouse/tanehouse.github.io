@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620">
+  <rect width="1000" height="620" fill="#dfe8ee"/>
+  <!-- evening sky: soft clouds and a small moon -->
+  <circle cx="860" cy="90" r="42" fill="#f7f0d0"/>
+  <circle cx="846" cy="80" r="8" fill="#e8ddb0"/>
+  <circle cx="872" cy="102" r="6" fill="#e8ddb0"/>
+  <ellipse cx="180" cy="90" rx="120" ry="30" fill="#f2f4f5"/>
+  <ellipse cx="250" cy="70" rx="90" ry="24" fill="#f7f8f9"/>
+  <ellipse cx="480" cy="110" rx="100" ry="24" fill="#eef1f2"/>
+  <!-- distant mountain silhouette -->
+  <path d="M620 470 L760 330 L900 470 Z" fill="#b9cdd9"/>
+  <path d="M760 330 L788 360 L732 360 Z" fill="#f5f0e6"/>
+  <!-- ground -->
+  <rect x="0" y="470" width="1000" height="150" fill="#9aa88a"/>
+  <rect x="0" y="470" width="1000" height="10" fill="#8a9878"/>
+  <!-- grass tufts -->
+  <path d="M60 470 q6 -18 12 0 q6 -14 12 0" fill="none" stroke="#6d8a5c" stroke-width="5" stroke-linecap="round"/>
+  <path d="M940 470 q6 -18 12 0 q6 -14 12 0" fill="none" stroke="#6d8a5c" stroke-width="5" stroke-linecap="round"/>
+  <!-- fallen leaves -->
+  <ellipse cx="470" cy="540" rx="12" ry="6" fill="#c98d4c" transform="rotate(-20 470 540)"/>
+  <ellipse cx="520" cy="580" rx="12" ry="6" fill="#b06a3c" transform="rotate(15 520 580)"/>
+  <ellipse cx="120" cy="560" rx="12" ry="6" fill="#c98d4c" transform="rotate(30 120 560)"/>
+  <!-- house character: light blue walls, holding up a tarot card -->
+  <g>
+    <rect x="110" y="300" width="260" height="170" rx="8" fill="#a8d0e6"/>
+    <path d="M90 308 L240 210 L390 308 Z" fill="#5b7fa6"/>
+    <path d="M90 308 L240 210 L390 308" fill="none" stroke="#4a6b8a" stroke-width="6" stroke-linejoin="round"/>
+    <rect x="300" y="216" width="34" height="52" fill="#c98d7a"/>
+    <rect x="295" y="210" width="44" height="12" rx="4" fill="#a86a5c"/>
+    <!-- door -->
+    <rect x="205" y="380" width="70" height="90" rx="6" fill="#7a5a3a"/>
+    <circle cx="264" cy="428" r="5" fill="#f4d35e"/>
+    <!-- windows -->
+    <rect x="140" y="330" width="56" height="56" rx="6" fill="#eaf4fa" stroke="#5b7fa6" stroke-width="5"/>
+    <line x1="168" y1="330" x2="168" y2="386" stroke="#5b7fa6" stroke-width="4"/>
+    <line x1="140" y1="358" x2="196" y2="358" stroke="#5b7fa6" stroke-width="4"/>
+    <rect x="290" y="330" width="56" height="56" rx="6" fill="#eaf4fa" stroke="#5b7fa6" stroke-width="5"/>
+    <line x1="318" y1="330" x2="318" y2="386" stroke="#5b7fa6" stroke-width="4"/>
+    <line x1="290" y1="358" x2="346" y2="358" stroke="#5b7fa6" stroke-width="4"/>
+    <!-- face on the wall, looking right toward the card -->
+    <circle cx="226" cy="322" r="8" fill="#333"/>
+    <circle cx="266" cy="322" r="8" fill="#333"/>
+    <path d="M230 342 q14 12 28 0" fill="none" stroke="#333" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="206" cy="338" r="9" fill="#f2a0a0" opacity="0.7"/>
+    <circle cx="286" cy="338" r="9" fill="#f2a0a0" opacity="0.7"/>
+    <!-- arm raised toward the card -->
+    <path d="M370 400 q70 -14 128 -52" fill="none" stroke="#7fa8c9" stroke-width="14" stroke-linecap="round"/>
+    <circle cx="502" cy="344" r="11" fill="#7fa8c9"/>
+  </g>
+  <!-- tarot card: the Hierophant, held up in the air -->
+  <g>
+    <rect x="560" y="120" width="200" height="310" rx="14" fill="#f7f0d0" stroke="#b89b3c" stroke-width="8"/>
+    <rect x="574" y="134" width="172" height="282" rx="8" fill="none" stroke="#b89b3c" stroke-width="3"/>
+    <text x="660" y="172" text-anchor="middle" font-size="30" font-family="Georgia, serif" fill="#8a6d1f">V</text>
+    <!-- mitre -->
+    <path d="M640 224 L660 186 L680 224 Z" fill="#c9a227"/>
+    <circle cx="660" cy="240" r="22" fill="#f2d5a0"/>
+    <path d="M640 232 q20 -10 40 0" fill="none" stroke="#d9b96a" stroke-width="4"/>
+    <!-- robe -->
+    <path d="M632 268 Q660 256 688 268 L700 372 L620 372 Z" fill="#b0503c"/>
+    <!-- raised right hand -->
+    <path d="M688 300 q14 -18 8 -34" fill="none" stroke="#b0503c" stroke-width="12" stroke-linecap="round"/>
+    <circle cx="698" cy="262" r="9" fill="#f2d5a0"/>
+    <path d="M694 256 q4 -6 8 0 M698 254 v-6" fill="none" stroke="#f2d5a0" stroke-width="3" stroke-linecap="round"/>
+    <!-- staff in left hand -->
+    <line x1="624" y1="296" x2="624" y2="372" stroke="#b89b3c" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="624" cy="288" r="8" fill="#b89b3c"/>
+    <!-- two crossed keys at the bottom -->
+    <g stroke="#8a6d1f" stroke-width="4" stroke-linecap="round" fill="none">
+      <line x1="632" y1="392" x2="688" y2="406"/>
+      <line x1="688" y1="392" x2="632" y2="406"/>
+      <circle cx="632" cy="392" r="5"/>
+      <circle cx="688" cy="392" r="5"/>
+    </g>
+  </g>
+  <!-- sparkles around the card -->
+  <path d="M540 180 l6 14 14 6 -14 6 -6 14 -6 -14 -14 -6 14 -6 Z" fill="#f4d35e"/>
+  <path d="M786 160 l5 11 11 5 -11 5 -5 11 -5 -11 -11 -5 11 -5 Z" fill="#f4d35e"/>
+  <path d="M540 420 l5 11 11 5 -11 5 -5 11 -5 -11 -11 -5 11 -5 Z" fill="#f4d35e"/>
+  <!-- Mike the calico cat, sitting by her empty bowl -->
+  <g transform="translate(210,0)">
+    <ellipse cx="620" cy="520" rx="56" ry="46" fill="#f5f0e6"/>
+    <path d="M584 484 q26 -16 48 2 q-7 30 -35 30 q-19 -7 -13 -32" fill="#e8a34c"/>
+    <path d="M626 482 q24 4 30 26 q-14 14 -31 7 q-7 -19 1 -33" fill="#5a4a3a"/>
+    <circle cx="620" cy="446" r="38" fill="#f5f0e6"/>
+    <path d="M590 420 L584 388 L612 406 Z" fill="#f5f0e6"/>
+    <path d="M650 420 L656 388 L628 406 Z" fill="#f5f0e6"/>
+    <path d="M592 414 L588 394 L606 404 Z" fill="#e8a34c"/>
+    <path d="M620 410 q24 -4 31 15 q-9 19 -29 15 q-10 -14 -2 -30" fill="#e8a34c"/>
+    <circle cx="606" cy="444" r="5" fill="#333"/>
+    <circle cx="634" cy="444" r="5" fill="#333"/>
+    <path d="M616 456 L624 456 L620 461 Z" fill="#d97b7b"/>
+    <path d="M620 461 q-7 7 -14 3 M620 461 q7 7 14 3" fill="none" stroke="#999" stroke-width="3" stroke-linecap="round"/>
+    <line x1="590" y1="456" x2="568" y2="450" stroke="#bbb" stroke-width="2" stroke-linecap="round"/>
+    <line x1="590" y1="462" x2="570" y2="464" stroke="#bbb" stroke-width="2" stroke-linecap="round"/>
+    <line x1="650" y1="456" x2="672" y2="450" stroke="#bbb" stroke-width="2" stroke-linecap="round"/>
+    <line x1="650" y1="462" x2="670" y2="464" stroke="#bbb" stroke-width="2" stroke-linecap="round"/>
+    <path d="M670 538 q36 5 30 -23" fill="none" stroke="#e8a34c" stroke-width="14" stroke-linecap="round"/>
+    <ellipse cx="596" cy="560" rx="14" ry="7" fill="#f5f0e6"/>
+    <ellipse cx="644" cy="560" rx="14" ry="7" fill="#f5f0e6"/>
+  </g>
+  <!-- empty bowl in front of Mike -->
+  <g>
+    <ellipse cx="756" cy="580" rx="38" ry="12" fill="#7fa8c9"/>
+    <ellipse cx="756" cy="576" rx="30" ry="8" fill="#eaf4fa"/>
+  </g>
+</svg>
