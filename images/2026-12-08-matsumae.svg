@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <!-- winter sky -->
+  <rect x="0" y="0" width="800" height="300" fill="#dfe9ef"/>
+  <!-- snow dots -->
+  <g fill="#ffffff">
+    <circle cx="60" cy="50" r="4"/>
+    <circle cx="200" cy="90" r="3"/>
+    <circle cx="330" cy="45" r="4"/>
+    <circle cx="700" cy="70" r="3"/>
+    <circle cx="760" cy="140" r="4"/>
+    <circle cx="120" cy="160" r="3"/>
+    <circle cx="480" cy="60" r="3"/>
+    <circle cx="560" cy="120" r="3"/>
+  </g>
+  <!-- Tsugaru Strait -->
+  <rect x="0" y="262" width="800" height="38" fill="#8fa9bd"/>
+  <!-- Honshu silhouette across the strait -->
+  <polygon points="0,300 120,282 260,292 400,278 540,292 680,284 800,294 800,300 0,300" fill="#7d95a8" opacity="0.6"/>
+  <!-- castle hill -->
+  <rect x="0" y="300" width="800" height="100" fill="#b9b3a4"/>
+  <!-- stone wall -->
+  <g>
+    <rect x="420" y="300" width="300" height="100" fill="#a8adb0"/>
+    <g stroke="#8a9094" stroke-width="2">
+      <line x1="420" y1="325" x2="720" y2="325"/>
+      <line x1="420" y1="350" x2="720" y2="350"/>
+      <line x1="420" y1="375" x2="720" y2="375"/>
+      <line x1="480" y1="300" x2="480" y2="325"/>
+      <line x1="560" y1="300" x2="560" y2="325"/>
+      <line x1="640" y1="300" x2="640" y2="325"/>
+      <line x1="520" y1="325" x2="520" y2="350"/>
+      <line x1="600" y1="325" x2="600" y2="350"/>
+      <line x1="680" y1="325" x2="680" y2="350"/>
+      <line x1="480" y1="350" x2="480" y2="375"/>
+      <line x1="560" y1="350" x2="560" y2="375"/>
+      <line x1="640" y1="350" x2="640" y2="375"/>
+      <line x1="520" y1="375" x2="520" y2="400"/>
+      <line x1="600" y1="375" x2="600" y2="400"/>
+      <line x1="680" y1="375" x2="680" y2="400"/>
+    </g>
+    <!-- snow on top of the wall -->
+    <rect x="420" y="300" width="300" height="8" fill="#ffffff" opacity="0.85"/>
+  </g>
+  <!-- Matsumae Castle keep, white three-tiered -->
+  <g>
+    <!-- base tier -->
+    <rect x="470" y="235" width="200" height="65" fill="#f5f2ea" stroke="#d8d2c2" stroke-width="2"/>
+    <polygon points="452,235 688,235 668,210 472,210" fill="#3c4147"/>
+    <polygon points="452,235 688,235 668,210 472,210" fill="none" stroke="#2c3136" stroke-width="1"/>
+    <!-- second tier -->
+    <rect x="495" y="175" width="150" height="60" fill="#f5f2ea" stroke="#d8d2c2" stroke-width="2"/>
+    <polygon points="478,175 662,175 642,150 498,150" fill="#3c4147"/>
+    <!-- third tier -->
+    <rect x="520" y="118" width="100" height="57" fill="#f5f2ea" stroke="#d8d2c2" stroke-width="2"/>
+    <polygon points="503,118 637,118 617,93 523,93" fill="#3c4147"/>
+    <!-- golden shachi on the top roof -->
+    <polygon points="523,93 530,78 537,93" fill="#d4a017"/>
+    <polygon points="603,93 610,78 617,93" fill="#d4a017"/>
+    <circle cx="570" cy="86" r="4" fill="#d4a017"/>
+    <!-- windows -->
+    <g fill="#3a3f45">
+      <rect x="490" y="255" width="14" height="20"/>
+      <rect x="530" y="255" width="14" height="20"/>
+      <rect x="600" y="255" width="14" height="20"/>
+      <rect x="640" y="255" width="14" height="20"/>
+      <rect x="515" y="192" width="12" height="18"/>
+      <rect x="575" y="192" width="12" height="18"/>
+      <rect x="612" y="192" width="12" height="18"/>
+      <rect x="540" y="135" width="10" height="16"/>
+      <rect x="575" y="135" width="10" height="16"/>
+    </g>
+  </g>
+  <!-- bare winter trees left of the castle -->
+  <g stroke="#5a4632" stroke-width="5" stroke-linecap="round" fill="none">
+    <line x1="330" y1="400" x2="330" y2="330"/>
+    <line x1="330" y1="368" x2="298" y2="344"/>
+    <line x1="330" y1="356" x2="360" y2="332"/>
+    <line x1="330" y1="344" x2="312" y2="322"/>
+  </g>
+  <g stroke="#5a4632" stroke-width="4" stroke-linecap="round" fill="none">
+    <line x1="760" y1="400" x2="760" y2="348"/>
+    <line x1="760" y1="378" x2="736" y2="360"/>
+    <line x1="760" y1="368" x2="782" y2="350"/>
+  </g>
+  <!-- moat -->
+  <rect x="0" y="400" width="800" height="100" fill="#7d9db0"/>
+  <path d="M0,400 L800,400 L800,412 Q600,420 400,412 Q200,404 0,412 Z" fill="#8fb0c2" opacity="0.7"/>
+  <!-- reflection of the keep in the moat -->
+  <g fill="#e8e6de" opacity="0.3">
+    <rect x="500" y="408" width="140" height="5"/>
+    <rect x="520" y="420" width="100" height="5"/>
+    <rect x="540" y="432" width="60" height="5"/>
+  </g>
+  <g stroke="#a9c3d2" stroke-width="3" opacity="0.8">
+    <line x1="60" y1="430" x2="180" y2="430"/>
+    <line x1="240" y1="452" x2="380" y2="452"/>
+    <line x1="560" y1="470" x2="720" y2="470"/>
+  </g>
+  <!-- house character standing on the near bank, looking at the castle -->
+  <g transform="translate(120,190) scale(0.45,0.45)">
+    <!-- legs -->
+    <line x1="140" y1="425" x2="140" y2="456" stroke="#5a4632" stroke-width="8" stroke-linecap="round"/>
+    <line x1="200" y1="425" x2="200" y2="456" stroke="#5a4632" stroke-width="8" stroke-linecap="round"/>
+    <!-- left arm down -->
+    <line x1="100" y1="355" x2="78" y2="386" stroke="#5a4632" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="75" cy="389" r="9" fill="#5a4632"/>
+    <!-- body -->
+    <rect x="98" y="288" width="150" height="140" fill="#a8d4ea" stroke="#7fb3d0" stroke-width="3"/>
+    <!-- roof -->
+    <polygon points="80,292 173,210 266,292" fill="#c9b8a3" stroke="#a89880" stroke-width="3"/>
+    <!-- chimney -->
+    <rect x="212" y="222" width="24" height="40" fill="#b0a090" stroke="#8f7f6d" stroke-width="2"/>
+    <!-- windows -->
+    <rect x="116" y="320" width="32" height="32" fill="#f5e6c4" stroke="#7fb3d0" stroke-width="2"/>
+    <rect x="192" y="320" width="32" height="32" fill="#f5e6c4" stroke="#7fb3d0" stroke-width="2"/>
+    <!-- door -->
+    <rect x="154" y="362" width="36" height="63" fill="#ffffff" stroke="#7fb3d0" stroke-width="2"/>
+    <circle cx="184" cy="394" r="3" fill="#7fb3d0"/>
+    <!-- face: dot eyes and smile above windows -->
+    <circle cx="134" cy="306" r="5" fill="#222222"/>
+    <circle cx="212" cy="306" r="5" fill="#222222"/>
+    <path d="M160 312 Q173 320 186 312" stroke="#222222" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <!-- right arm raised toward the castle -->
+    <line x1="248" y1="355" x2="296" y2="330" stroke="#7fb8d8" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="300" cy="328" r="10" fill="#7fb8d8"/>
+  </g>
+  <!-- wooden sign -->
+  <g>
+    <rect x="300" y="384" width="10" height="18" fill="#5a4632"/>
+    <rect x="252" y="352" width="106" height="32" rx="4" fill="#f5e6c4" stroke="#8a7a5a" stroke-width="2"/>
+    <text x="305" y="374" font-family="Noto Sans CJK JP, sans-serif" font-size="15" fill="#5a4632" text-anchor="middle">松前城</text>
+  </g>
+</svg>
