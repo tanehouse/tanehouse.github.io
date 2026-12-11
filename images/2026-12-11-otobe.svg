@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <rect x="0" y="0" width="800" height="500" fill="#dfe9ef"/>
+  <g fill="#ffffff">
+    <circle cx="90" cy="55" r="4"/><circle cx="250" cy="80" r="3"/><circle cx="520" cy="45" r="4"/><circle cx="700" cy="90" r="3"/><circle cx="620" cy="140" r="3"/>
+  </g>
+  <!-- sea -->
+  <rect x="0" y="360" width="800" height="140" fill="#7fb0c9"/>
+  <g stroke="#ffffff" stroke-width="3" fill="none" stroke-linecap="round">
+    <path d="M40 400 q14 -9 28 0 q14 9 28 0"/>
+    <path d="M120 445 q14 -9 28 0 q14 9 28 0"/>
+    <path d="M620 455 q14 -9 28 0 q14 9 28 0"/>
+    <path d="M700 410 q14 -9 28 0 q14 9 28 0"/>
+  </g>
+  <!-- white cliff Shirafura -->
+  <path d="M80 370 L120 150 L210 120 L300 145 L390 115 L480 140 L570 118 L660 145 L720 370 Z" fill="#f7f3e8" stroke="#cfc8b8" stroke-width="3"/>
+  <g stroke="#ddd3bd" stroke-width="5" fill="none" stroke-linecap="round">
+    <path d="M170 150 L155 350"/><path d="M270 145 L285 350"/><path d="M380 130 L365 350"/><path d="M490 140 L510 350"/><path d="M600 135 L590 350"/>
+  </g>
+  <g fill="#e8dfca">
+    <ellipse cx="220" cy="230" rx="34" ry="14"/><ellipse cx="440" cy="250" rx="40" ry="15"/><ellipse cx="630" cy="220" rx="30" ry="12"/>
+  </g>
+  <!-- grass on top -->
+  <path d="M110 152 L210 118 L300 144 L390 113 L480 139 L570 116 L660 144 L675 160 L120 168 Z" fill="#8aa87a"/>
+  <!-- kuguri-iwa tunnel -->
+  <path d="M330 370 L345 285 Q375 260 405 285 L420 370 Z" fill="#5d6a70"/>
+  <path d="M352 370 L360 305 Q375 292 390 305 L398 370 Z" fill="#a9c9d8"/>
+  <!-- beach -->
+  <path d="M0 370 Q200 345 420 368 Q640 390 800 365 L800 405 Q420 430 0 405 Z" fill="#c9b18c"/>
+  <!-- house character, light blue walls, standing on beach looking up -->
+  <g>
+    <polygon points="545,330 610,278 675,330" fill="#8a5a44"/>
+    <rect x="558" y="330" width="104" height="86" fill="#a8d4e6" stroke="#6fa8c4" stroke-width="3"/>
+    <rect x="578" y="350" width="24" height="24" fill="#fff7d6" stroke="#6fa8c4" stroke-width="2"/>
+    <rect x="622" y="350" width="24" height="24" fill="#fff7d6" stroke="#6fa8c4" stroke-width="2"/>
+    <circle cx="590" cy="362" r="3" fill="#33424c"/><circle cx="634" cy="362" r="3" fill="#33424c"/>
+    <path d="M600 392 q12 9 24 0" stroke="#33424c" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <rect x="600" y="398" width="24" height="18" fill="#7a4a36"/>
+    <line x1="558" y1="380" x2="528" y2="355" stroke="#6fa8c4" stroke-width="7" stroke-linecap="round"/>
+    <line x1="662" y1="380" x2="690" y2="355" stroke="#6fa8c4" stroke-width="7" stroke-linecap="round"/>
+  </g>
+  <text x="400" y="478" text-anchor="middle" font-family="Noto Sans CJK JP" font-size="22" fill="#33505f">シラフラの白い壁</text>
+</svg>
