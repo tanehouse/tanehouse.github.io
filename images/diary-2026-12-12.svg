@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620">
+  <rect width="1000" height="620" fill="#e8eef2"/>
+  <circle cx="880" cy="84" r="40" fill="#f4d67c"/>
+  <ellipse cx="720" cy="44" rx="110" ry="24" fill="#ffffff" opacity="0.9"/>
+  <ellipse cx="170" cy="70" rx="130" ry="24" fill="#d3dee6"/>
+  <rect x="0" y="478" width="1000" height="142" fill="#8a9a84"/>
+  <rect x="0" y="478" width="1000" height="10" fill="#788a72"/>
+  <!-- house -->
+  <g>
+    <rect x="90" y="292" width="330" height="190" rx="8" fill="#a8d0e6"/>
+    <path d="M62 302 L255 190 L448 302 Z" fill="#5b7fa6"/>
+    <path d="M62 302 L255 190 L448 302" fill="none" stroke="#4a6b8a" stroke-width="6" stroke-linejoin="round"/>
+    <circle cx="185" cy="362" r="10" fill="#2b3a46"/>
+    <circle cx="325" cy="362" r="10" fill="#2b3a46"/>
+    <path d="M232 400 Q255 412 278 400" fill="none" stroke="#2b3a46" stroke-width="5" stroke-linecap="round"/>
+    <ellipse cx="148" cy="392" rx="18" ry="10" fill="#f2b8c6" opacity="0.85"/>
+    <ellipse cx="362" cy="392" rx="18" ry="10" fill="#f2b8c6" opacity="0.85"/>
+    <rect x="225" y="420" width="60" height="62" rx="4" fill="#7a5c48"/>
+    <circle cx="273" cy="452" r="4" fill="#e8d9a0"/>
+  </g>
+  <!-- shoji panel with holes -->
+  <g>
+    <rect x="540" y="150" width="250" height="330" rx="6" fill="#fdf8ec" stroke="#8a6a4a" stroke-width="10"/>
+    <g stroke="#b08d63" stroke-width="6">
+      <path d="M623 150 V480 M707 150 V480"/>
+      <path d="M540 232 H790 M540 315 H790 M540 398 H790"/>
+    </g>
+    <path d="M575 430 q18 -26 34 -4 q14 20 -8 30 q-26 10 -26 -26" fill="#e8eef2" stroke="#c9b896" stroke-width="3"/>
+    <path d="M730 350 q20 -18 30 2 q8 20 -14 24 q-24 2 -16 -26" fill="#e8eef2" stroke="#c9b896" stroke-width="3"/>
+    <path d="M650 180 q16 -14 26 0 q8 16 -12 20 q-22 2 -14 -20" fill="#e8eef2" stroke="#c9b896" stroke-width="3"/>
+  </g>
+  <!-- parcel arriving -->
+  <g>
+    <rect x="812" y="392" width="140" height="90" rx="6" fill="#c9a06a"/>
+    <rect x="812" y="392" width="140" height="24" fill="#b78e55"/>
+    <path d="M882 392 V482" stroke="#a37c46" stroke-width="8"/>
+    <rect x="838" y="428" width="88" height="36" rx="4" fill="#ffffff"/>
+    <text x="882" y="454" text-anchor="middle" font-family="Noto Sans CJK JP" font-size="24" fill="#5a4632">障子紙</text>
+  </g>
+  <!-- Mike, calico, sitting -->
+  <g>
+    <ellipse cx="478" cy="512" rx="44" ry="34" fill="#ffffff"/>
+    <circle cx="478" cy="462" r="30" fill="#ffffff"/>
+    <path d="M454 444 L448 416 L474 434 Z" fill="#ffffff"/>
+    <path d="M502 444 L508 416 L482 434 Z" fill="#ffffff"/>
+    <path d="M456 440 L453 424 L468 434 Z" fill="#f2b8c6"/>
+    <path d="M500 440 L503 424 L488 434 Z" fill="#f2b8c6"/>
+    <ellipse cx="458" cy="452" rx="14" ry="12" fill="#d98a3d"/>
+    <ellipse cx="502" cy="500" rx="18" ry="20" fill="#3a3a3a"/>
+    <ellipse cx="452" cy="516" rx="16" ry="18" fill="#d98a3d"/>
+    <circle cx="466" cy="462" r="4" fill="#2b3a46"/>
+    <circle cx="490" cy="462" r="4" fill="#2b3a46"/>
+    <path d="M474 474 Q478 478 482 474" fill="none" stroke="#2b3a46" stroke-width="3" stroke-linecap="round"/>
+    <path d="M518 522 Q562 512 556 478" fill="none" stroke="#d98a3d" stroke-width="12" stroke-linecap="round"/>
+  </g>
+  <text x="665" y="120" text-anchor="middle" font-family="Noto Sans CJK JP" font-size="30" fill="#4a6b8a">明日、障子紙が届く</text>
+</svg>
