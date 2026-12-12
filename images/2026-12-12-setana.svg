@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <rect x="0" y="0" width="800" height="500" fill="#dcebf2"/>
+  <g fill="#ffffff" opacity="0.85">
+    <ellipse cx="140" cy="70" rx="70" ry="20"/><ellipse cx="620" cy="55" rx="90" ry="22"/>
+  </g>
+  <!-- sea -->
+  <rect x="0" y="300" width="800" height="200" fill="#6fa8c4"/>
+  <g stroke="#ffffff" stroke-width="3" fill="none" stroke-linecap="round">
+    <path d="M30 360 q14 -9 28 0 q14 9 28 0"/>
+    <path d="M660 380 q14 -9 28 0 q14 9 28 0"/>
+    <path d="M520 430 q14 -9 28 0 q14 9 28 0"/>
+  </g>
+  <!-- Sanbonsugi-iwa: two close, one apart -->
+  <path d="M430 330 L455 170 Q500 120 545 170 L565 330 Z" fill="#4c5a52"/>
+  <path d="M555 330 L575 195 Q615 150 650 195 L665 330 Z" fill="#5a6b5f"/>
+  <path d="M250 330 L262 235 Q285 205 308 235 L318 330 Z" fill="#66766a"/>
+  <g fill="#7d9b76">
+    <ellipse cx="500" cy="150" rx="42" ry="18"/>
+    <ellipse cx="612" cy="178" rx="34" ry="15"/>
+    <ellipse cx="285" cy="222" rx="24" ry="11"/>
+  </g>
+  <g stroke="#ffffff" stroke-width="4" fill="none" stroke-linecap="round">
+    <path d="M420 338 q30 -12 60 0 q30 12 60 0 q30 -12 60 0 q30 12 60 0"/>
+    <path d="M235 338 q25 -10 50 0 q25 10 50 0"/>
+  </g>
+  <!-- beach -->
+  <path d="M0 400 Q260 370 520 398 Q700 415 800 400 L800 500 L0 500 Z" fill="#d8c49a"/>
+  <!-- house character -->
+  <g>
+    <polygon points="80,390 150,330 220,390" fill="#8a5a44"/>
+    <rect x="95" y="390" width="110" height="82" fill="#a8d4e6" stroke="#6fa8c4" stroke-width="3"/>
+    <rect x="112" y="408" width="24" height="24" fill="#fff7d6" stroke="#6fa8c4" stroke-width="2"/>
+    <rect x="165" y="408" width="24" height="24" fill="#fff7d6" stroke="#6fa8c4" stroke-width="2"/>
+    <rect x="138" y="438" width="26" height="34" fill="#7a4a35"/>
+    <circle cx="124" cy="420" r="3" fill="#333"/><circle cx="177" cy="420" r="3" fill="#333"/>
+    <path d="M140 452 q11 8 22 0" stroke="#333" stroke-width="3" fill="none" stroke-linecap="round"/>
+  </g>
+  <text x="530" y="482" font-family="Noto Sans CJK JP" font-size="22" fill="#3d5a6b" text-anchor="middle">三本杉岩 — 二本は寄り添い、一本は離れて</text>
+</svg>
