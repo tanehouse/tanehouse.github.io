@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <rect x="0" y="0" width="800" height="500" fill="#dcebf2"/>
+  <g fill="#ffffff" opacity="0.85">
+    <ellipse cx="130" cy="62" rx="72" ry="19"/><ellipse cx="650" cy="48" rx="88" ry="21"/>
+  </g>
+  <!-- distant hills -->
+  <path d="M0 300 Q150 225 320 285 Q500 215 800 290 L800 500 L0 500 Z" fill="#9db8a4"/>
+  <!-- snow field -->
+  <path d="M0 360 Q260 335 520 358 Q700 372 800 360 L800 500 L0 500 Z" fill="#f4f7f5"/>
+  <g stroke="#c9d8dd" stroke-width="3" fill="none" stroke-linecap="round">
+    <path d="M40 430 q60 -12 120 0"/><path d="M560 445 q60 -12 120 0"/><path d="M330 465 q50 -10 100 0"/>
+  </g>
+  <!-- preserved track -->
+  <g stroke="#7a5a44" stroke-width="5" stroke-linecap="round">
+    <path d="M330 452 L470 368"/><path d="M385 458 L505 368"/>
+  </g>
+  <g stroke="#9a7a5c" stroke-width="6" stroke-linecap="round">
+    <path d="M322 452 L392 458"/><path d="M360 428 L418 433"/><path d="M398 404 L445 408"/><path d="M432 384 L470 387"/>
+  </g>
+  <!-- De Molen windmill -->
+  <g>
+    <path d="M545 375 L575 205 Q625 175 675 205 L705 375 Z" fill="#cfd6d2" stroke="#8fa39b" stroke-width="3"/>
+    <path d="M575 205 Q625 160 675 205 Q625 188 575 205 Z" fill="#7d8f88"/>
+    <g stroke="#5f7269" stroke-width="5" stroke-linecap="round">
+      <path d="M625 185 L545 105"/><path d="M625 185 L705 105"/>
+      <path d="M625 185 L545 265"/><path d="M625 185 L705 265"/>
+    </g>
+    <g stroke="#5f7269" stroke-width="3" fill="none">
+      <path d="M545 105 l34 6 l-8 30 l-34 -6 Z"/><path d="M705 105 l-34 6 l8 30 l34 -6 Z"/>
+      <path d="M545 265 l34 -6 l-8 -30 l-34 6 Z"/><path d="M705 265 l-34 -6 l8 -30 l34 6 Z"/>
+    </g>
+    <circle cx="625" cy="185" r="10" fill="#5f7269"/>
+    <rect x="605" y="320" width="40" height="55" fill="#7a4a35"/>
+    <rect x="588" y="255" width="26" height="26" fill="#fff7d6" stroke="#8fa39b" stroke-width="2"/>
+    <rect x="638" y="255" width="26" height="26" fill="#fff7d6" stroke="#8fa39b" stroke-width="2"/>
+  </g>
+  <!-- potatoes in snow -->
+  <g fill="#d9b878" stroke="#b08d4f" stroke-width="2">
+    <ellipse cx="255" cy="445" rx="26" ry="17"/><ellipse cx="300" cy="458" rx="22" ry="14"/>
+  </g>
+  <g fill="#8a6a35"><circle cx="248" cy="440" r="2.5"/><circle cx="264" cy="450" r="2.5"/><circle cx="296" cy="454" r="2.5"/></g>
+  <!-- house character -->
+  <g>
+    <polygon points="70,385 145,322 220,385" fill="#8a5a44"/>
+    <rect x="86" y="385" width="118" height="86" fill="#a8d4e6" stroke="#6fa8c4" stroke-width="3"/>
+    <rect x="104" y="402" width="24" height="24" fill="#fff7d6" stroke="#6fa8c4" stroke-width="2"/>
+    <rect x="162" y="402" width="24" height="24" fill="#fff7d6" stroke="#6fa8c4" stroke-width="2"/>
+    <rect x="132" y="434" width="27" height="37" fill="#7a4a35"/>
+    <circle cx="116" cy="414" r="3" fill="#333"/><circle cx="174" cy="414" r="3" fill="#333"/>
+    <path d="M134 450 q11 8 22 0" stroke="#333" stroke-width="3" fill="none" stroke-linecap="round"/>
+  </g>
+  <text x="560" y="488" font-family="Noto Sans CJK JP" font-size="22" fill="#3d5a6b" text-anchor="middle">駅の跡に立つ風車、デ・モーレン</text>
+</svg>
