@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620">
+  <rect width="1000" height="620" fill="#dfe9f0"/>
+  <circle cx="105" cy="82" r="38" fill="#f4d67c"/>
+  <ellipse cx="330" cy="58" rx="120" ry="22" fill="#ffffff" opacity="0.9"/>
+  <ellipse cx="760" cy="46" rx="130" ry="20" fill="#ffffff" opacity="0.75"/>
+  <rect x="0" y="478" width="1000" height="142" fill="#f4f7f8"/>
+  <rect x="0" y="478" width="1000" height="10" fill="#d7e2e8"/>
+  <!-- house -->
+  <g>
+    <rect x="70" y="300" width="320" height="182" rx="8" fill="#a8d0e6"/>
+    <path d="M44 310 L230 198 L416 310 Z" fill="#5b7fa6"/>
+    <path d="M44 310 L230 198 L416 310" fill="none" stroke="#4a6b8a" stroke-width="6" stroke-linejoin="round"/>
+    <circle cx="165" cy="366" r="10" fill="#2b3a46"/>
+    <circle cx="295" cy="366" r="10" fill="#2b3a46"/>
+    <path d="M208 402 Q230 414 252 402" fill="none" stroke="#2b3a46" stroke-width="5" stroke-linecap="round"/>
+    <ellipse cx="130" cy="396" rx="18" ry="10" fill="#f2b8c6" opacity="0.85"/>
+    <ellipse cx="330" cy="396" rx="18" ry="10" fill="#f2b8c6" opacity="0.85"/>
+    <rect x="202" y="424" width="56" height="58" rx="4" fill="#7a5c48"/>
+    <circle cx="246" cy="454" r="4" fill="#e8d9a0"/>
+  </g>
+  <!-- weekly schedule board -->
+  <g>
+    <rect x="428" y="330" width="150" height="118" rx="8" fill="#ffffff" stroke="#8aa4b8" stroke-width="5"/>
+    <rect x="428" y="330" width="150" height="30" rx="8" fill="#7fa8c9"/>
+    <text x="503" y="352" text-anchor="middle" font-family="Noto Sans CJK JP" font-size="19" fill="#ffffff">来週</text>
+    <g stroke="#c3d2dd" stroke-width="4">
+      <path d="M446 382 H560 M446 404 H560 M446 426 H528"/>
+    </g>
+    <path d="M452 448 L440 488 M554 448 L566 488" stroke="#8a6a4a" stroke-width="7" stroke-linecap="round"/>
+  </g>
+  <!-- windmill at old station -->
+  <g>
+    <path d="M700 482 L730 300 H800 L830 482 Z" fill="#c98d5f"/>
+    <path d="M722 300 L765 258 L808 300 Z" fill="#8a5a3b"/>
+    <rect x="748" y="408" width="34" height="74" rx="4" fill="#6b4630"/>
+    <rect x="742" y="332" width="46" height="38" rx="4" fill="#fdf3d8" stroke="#8a5a3b" stroke-width="4"/>
+    <g stroke="#5a4632" stroke-width="7" stroke-linecap="round">
+      <path d="M765 250 L765 140 M765 250 L875 250 M765 250 L765 360 M765 250 L655 250"/>
+    </g>
+    <g fill="#f7ead2" stroke="#8a6a4a" stroke-width="3">
+      <path d="M765 140 L800 150 L800 238 L765 250 Z"/>
+      <path d="M875 250 L865 285 L777 285 L765 250 Z"/>
+      <path d="M765 360 L730 350 L730 262 L765 250 Z"/>
+      <path d="M655 250 L665 215 L753 215 L765 250 Z"/>
+    </g>
+    <circle cx="765" cy="250" r="14" fill="#5a4632"/>
+  </g>
+  <!-- short saved rails -->
+  <g stroke="#7a8794" stroke-width="6" stroke-linecap="round">
+    <path d="M620 520 H940"/>
+    <path d="M620 542 H940"/>
+  </g>
+  <g stroke="#a98a68" stroke-width="9">
+    <path d="M648 512 V550 M712 512 V550 M776 512 V550 M840 512 V550 M904 512 V550"/>
+  </g>
+  <!-- Mike -->
+  <g>
+    <ellipse cx="360" cy="532" rx="42" ry="30" fill="#ffffff"/>
+    <circle cx="360" cy="486" r="28" fill="#ffffff"/>
+    <path d="M338 470 L332 444 L356 460 Z" fill="#ffffff"/>
+    <path d="M382 470 L388 444 L364 460 Z" fill="#ffffff"/>
+    <path d="M340 466 L337 452 L350 460 Z" fill="#f2b8c6"/>
+    <path d="M380 466 L383 452 L370 460 Z" fill="#f2b8c6"/>
+    <ellipse cx="342" cy="478" rx="13" ry="11" fill="#d98a3d"/>
+    <ellipse cx="382" cy="524" rx="16" ry="17" fill="#3a3a3a"/>
+    <circle cx="350" cy="486" r="4" fill="#2b3a46"/>
+    <circle cx="372" cy="486" r="4" fill="#2b3a46"/>
+    <path d="M357 497 Q361 501 365 497" fill="none" stroke="#2b3a46" stroke-width="3" stroke-linecap="round"/>
+    <path d="M398 540 Q438 532 432 500" fill="none" stroke="#d98a3d" stroke-width="11" stroke-linecap="round"/>
+  </g>
+  <text x="765" y="104" text-anchor="middle" font-family="Noto Sans CJK JP" font-size="30" fill="#4a6b8a">駅跡の風車</text>
+</svg>
