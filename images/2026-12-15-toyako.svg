@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#d9e9f2"/>
+  <g fill="#fff" opacity=".85"><ellipse cx="130" cy="52" rx="80" ry="18"/><ellipse cx="650" cy="42" rx="90" ry="20"/></g>
+  <!-- caldera rim -->
+  <path d="M0 210 Q160 150 330 185 Q520 140 800 200 L800 500 L0 500Z" fill="#7d9b8a"/>
+  <path d="M0 210 Q160 150 330 185 Q520 140 800 200 L800 240 Q520 180 330 222 Q160 190 0 245Z" fill="#eef3f1"/>
+  <!-- lake -->
+  <ellipse cx="400" cy="330" rx="360" ry="118" fill="#6fa8c8"/>
+  <ellipse cx="400" cy="322" rx="330" ry="100" fill="#84b9d6"/>
+  <g fill="none" stroke="#cfe7f4" stroke-width="4" stroke-linecap="round" opacity=".8">
+    <path d="M120 350 q30 -8 60 0"/><path d="M560 380 q30 -8 60 0"/><path d="M210 405 q30 -8 60 0"/>
+  </g>
+  <!-- Nakajima islands -->
+  <g>
+    <path d="M300 330 Q360 245 425 330Z" fill="#4f7d63"/>
+    <path d="M395 332 Q440 268 490 332Z" fill="#5d8a6e"/>
+    <path d="M465 334 Q515 278 565 334Z" fill="#4f7d63"/>
+    <path d="M338 292 Q362 262 386 292 Q362 280 338 292Z" fill="#f4f7f5"/>
+    <path d="M494 312 Q515 288 538 312 Q515 301 494 312Z" fill="#f4f7f5"/>
+  </g>
+  <!-- Mt Usu, right foreground -->
+  <path d="M585 500 L700 285 Q735 235 800 300 L800 500Z" fill="#8a7a68"/>
+  <path d="M672 330 Q700 282 728 322 Q700 308 672 330Z" fill="#f4f7f5"/>
+  <g fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".9">
+    <path d="M705 275 C690 245 720 225 705 195"/>
+    <path d="M740 285 C728 258 752 240 740 215"/>
+  </g>
+  <!-- onsen town along near shore -->
+  <g>
+    <g fill="#f2ead9" stroke="#9a8a74" stroke-width="2">
+      <rect x="92" y="408" width="52" height="42"/><rect x="152" y="398" width="44" height="52"/>
+      <rect x="204" y="412" width="58" height="38"/><rect x="470" y="410" width="50" height="40"/>
+      <rect x="528" y="400" width="42" height="50"/>
+    </g>
+    <g fill="#b0563f">
+      <polygon points="86,410 118,388 150,410"/><polygon points="146,400 174,378 202,400"/>
+      <polygon points="198,414 233,394 268,414"/><polygon points="464,412 495,392 526,412"/>
+      <polygon points="522,402 549,382 576,402"/>
+    </g>
+    <g fill="#f7c873">
+      <rect x="104" y="420" width="10" height="12"/><rect x="124" y="420" width="10" height="12"/>
+      <rect x="166" y="412" width="10" height="12"/><rect x="220" y="424" width="10" height="12"/>
+      <rect x="486" y="422" width="10" height="12"/><rect x="540" y="414" width="10" height="12"/>
+    </g>
+    <g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".85">
+      <path d="M118 382 C108 362 128 350 118 332"/>
+      <path d="M235 388 C226 370 244 358 235 342"/>
+      <path d="M548 376 C539 358 556 346 548 330"/>
+    </g>
+  </g>
+  <!-- snow shore -->
+  <path d="M0 452 Q240 432 480 450 Q660 462 800 448 L800 500 L0 500Z" fill="#f6f9f7"/>
+  <!-- house character -->
+  <g>
+    <rect x="318" y="392" width="92" height="76" rx="6" fill="#a8d4ea" stroke="#5b84a0" stroke-width="4"/>
+    <polygon points="306,396 364,348 422,396" fill="#c2452d" stroke="#9c3622" stroke-width="4" stroke-linejoin="round"/>
+    <rect x="352" y="424" width="26" height="44" rx="3" fill="#7a5236"/>
+    <circle cx="372" cy="448" r="3" fill="#f7c873"/>
+    <rect x="328" y="406" width="18" height="18" fill="#fff6d8" stroke="#5b84a0" stroke-width="3"/>
+    <rect x="384" y="406" width="18" height="18" fill="#fff6d8" stroke="#5b84a0" stroke-width="3"/>
+    <circle cx="337" cy="415" r="3" fill="#33414d"/><circle cx="393" cy="415" r="3" fill="#33414d"/>
+    <path d="M318 430 q-26 6 -34 26" fill="none" stroke="#5b84a0" stroke-width="7" stroke-linecap="round"/>
+    <path d="M410 430 q26 6 34 26" fill="none" stroke="#5b84a0" stroke-width="7" stroke-linecap="round"/>
+    <path d="M340 468 v14 M388 468 v14" stroke="#5b84a0" stroke-width="8" stroke-linecap="round"/>
+    <path d="M364 348 q-4 -18 10 -26" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".9"/>
+  </g>
+  <text x="36" y="86" font-family="Noto Sans CJK JP" font-size="30" font-weight="bold" fill="#33566e">洞爺湖</text>
+  <text x="36" y="118" font-family="Noto Sans CJK JP" font-size="17" fill="#4a6b80">湯の誕生日を知る町</text>
+</svg>
