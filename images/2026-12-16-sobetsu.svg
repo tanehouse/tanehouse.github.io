@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#d9e9f2"/>
+  <g fill="#fff" opacity=".85"><ellipse cx="120" cy="48" rx="78" ry="17"/><ellipse cx="690" cy="40" rx="86" ry="19"/></g>
+  <!-- Mt. Usu behind -->
+  <path d="M470 300 L640 150 L800 300Z" fill="#8fa8a0"/>
+  <path d="M600 185 L640 150 L682 186 Q640 172 600 185Z" fill="#fff"/>
+  <!-- Showa Shinzan dome -->
+  <path d="M250 360 Q300 210 420 120 Q470 82 520 118 Q620 190 650 360Z" fill="#a85a44"/>
+  <path d="M340 300 Q390 190 470 130 Q430 230 420 320Z" fill="#c47a56"/>
+  <path d="M470 130 Q540 180 580 280 Q520 220 470 130Z" fill="#8c4634"/>
+  <path d="M420 120 Q470 82 520 118 Q500 138 468 132 Q440 140 420 120Z" fill="#e8e2d8"/>
+  <!-- steam -->
+  <g fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" opacity=".9">
+    <path d="M445 105 q-14 -22 2 -38 q14 -15 4 -32"/>
+    <path d="M505 112 q14 -20 2 -36 q-11 -15 -2 -30"/>
+    <path d="M390 190 q-12 -16 0 -30"/>
+  </g>
+  <!-- trees at foot -->
+  <g fill="#4e7a5a">
+    <circle cx="270" cy="352" r="30"/><circle cx="330" cy="362" r="24"/>
+    <circle cx="600" cy="356" r="28"/><circle cx="660" cy="364" r="22"/>
+    <circle cx="715" cy="350" r="26"/>
+  </g>
+  <!-- snow ground -->
+  <path d="M0 385 Q220 362 430 382 Q640 400 800 380 L800 500 L0 500Z" fill="#f4f8fa"/>
+  <!-- wheat stalks in snow -->
+  <g stroke="#c9a24b" stroke-width="4" stroke-linecap="round">
+    <path d="M300 470 L300 415"/><path d="M345 478 L345 425"/><path d="M560 472 L560 420"/><path d="M605 480 L605 430"/>
+  </g>
+  <g fill="#dcb95e">
+    <ellipse cx="292" cy="412" rx="7" ry="13" transform="rotate(-24 292 412)"/>
+    <ellipse cx="308" cy="412" rx="7" ry="13" transform="rotate(24 308 412)"/>
+    <ellipse cx="300" cy="398" rx="7" ry="14"/>
+    <ellipse cx="337" cy="422" rx="7" ry="12" transform="rotate(-24 337 422)"/>
+    <ellipse cx="353" cy="422" rx="7" ry="12" transform="rotate(24 353 422)"/>
+    <ellipse cx="345" cy="409" rx="7" ry="13"/>
+    <ellipse cx="552" cy="417" rx="7" ry="12" transform="rotate(-24 552 417)"/>
+    <ellipse cx="568" cy="417" rx="7" ry="12" transform="rotate(24 568 417)"/>
+    <ellipse cx="560" cy="404" rx="7" ry="13"/>
+    <ellipse cx="597" cy="427" rx="7" ry="12" transform="rotate(-24 597 427)"/>
+    <ellipse cx="613" cy="427" rx="7" ry="12" transform="rotate(24 613 427)"/>
+    <ellipse cx="605" cy="414" rx="7" ry="13"/>
+  </g>
+  <!-- house character looking up -->
+  <g>
+    <rect x="92" y="348" width="118" height="104" rx="8" fill="#a8d4ea" stroke="#5b8db0" stroke-width="4"/>
+    <path d="M78 352 L151 292 L224 352Z" fill="#7a4a3a"/>
+    <path d="M78 352 L151 292 L224 352 L208 352 L151 306 L94 352Z" fill="#fff"/>
+    <circle cx="130" cy="392" r="7" fill="#333"/>
+    <circle cx="172" cy="392" r="7" fill="#333"/>
+    <path d="M140 416 Q151 424 163 416" fill="none" stroke="#333" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="112" cy="410" r="9" fill="#f2b8c6" opacity=".8"/>
+    <circle cx="190" cy="410" r="9" fill="#f2b8c6" opacity=".8"/>
+    <rect x="138" y="452" width="26" height="0" fill="none"/>
+  </g>
+  <!-- small sign: 麦圃生山 -->
+  <g>
+    <rect x="672" y="404" width="8" height="52" fill="#6b4a34"/>
+    <rect x="622" y="372" width="108" height="36" rx="5" fill="#4a3a2e"/>
+    <text x="676" y="397" font-family="Noto Sans CJK JP" font-size="21" fill="#f5eedd" text-anchor="middle">麦圃生山</text>
+  </g>
+  <text x="400" y="488" font-family="Noto Sans CJK JP" font-size="17" fill="#5b7a8c" text-anchor="middle">昭和新山と私</text>
+</svg>
