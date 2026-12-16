@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620">
+  <rect width="1000" height="620" fill="#dfeaf2"/>
+  <circle cx="110" cy="84" r="40" fill="#f6df9a"/>
+  <!-- Showa-shinzan dome -->
+  <path d="M600 470 Q700 250 800 250 Q900 250 980 470 Z" fill="#b0765a"/>
+  <path d="M660 470 Q730 320 800 320 Q870 320 940 470 Z" fill="#9c6248" opacity="0.7"/>
+  <g fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round" opacity="0.85">
+    <path d="M780 232 q-16 -24 0 -44 q16 -20 2 -38"/>
+    <path d="M826 236 q-14 -22 0 -40 q14 -18 2 -34"/>
+  </g>
+  <!-- snow ground -->
+  <rect x="0" y="470" width="1000" height="150" fill="#f4f7f9"/>
+  <path d="M0 470 Q250 448 520 470 T1000 470 L1000 620 L0 620 Z" fill="#eef3f6"/>
+  <!-- house -->
+  <g>
+    <rect x="196" y="238" width="32" height="56" fill="#8a6a55"/>
+    <rect x="150" y="330" width="320" height="170" rx="8" fill="#a8d0e6"/>
+    <path d="M108 344 L310 218 L512 344 Z" fill="#5b7fa6"/>
+    <path d="M108 344 L310 218 L512 344" fill="none" stroke="#425f7d" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M150 300 L310 218 L470 300 L452 300 L310 234 L168 300 Z" fill="#f4f7f9" opacity="0.9"/>
+    <rect x="182" y="366" width="48" height="42" rx="4" fill="#f2d98a"/>
+    <rect x="390" y="366" width="48" height="42" rx="4" fill="#f2d98a"/>
+    <circle cx="272" cy="392" r="9" fill="#2b3a46"/>
+    <circle cx="348" cy="392" r="9" fill="#2b3a46"/>
+    <path d="M294 424 Q310 436 326 424" fill="none" stroke="#2b3a46" stroke-width="5" stroke-linecap="round"/>
+    <ellipse cx="240" cy="418" rx="16" ry="9" fill="#f2b8c6" opacity="0.85"/>
+    <ellipse cx="380" cy="418" rx="16" ry="9" fill="#f2b8c6" opacity="0.85"/>
+    <rect x="288" y="446" width="44" height="54" rx="4" fill="#7a5c48"/>
+    <circle cx="322" cy="474" r="4" fill="#f2d98a"/>
+  </g>
+  <!-- duck hanging under eaves -->
+  <g>
+    <line x1="486" y1="330" x2="486" y2="372" stroke="#7a5c48" stroke-width="4"/>
+    <ellipse cx="486" cy="404" rx="26" ry="34" fill="#8a7a68"/>
+    <ellipse cx="486" cy="412" rx="17" ry="24" fill="#a08d76"/>
+    <circle cx="486" cy="368" r="13" fill="#5f7263"/>
+    <path d="M474 372 L486 384 L498 372 Z" fill="#e8a33d"/>
+    <path d="M462 392 q-14 10 -10 26 q14 -4 18 -18 Z" fill="#77644f"/>
+    <path d="M510 392 q14 10 10 26 q-14 -4 -18 -18 Z" fill="#77644f"/>
+  </g>
+  <!-- cat looking up -->
+  <g>
+    <ellipse cx="560" cy="540" rx="42" ry="30" fill="#f4f1ea"/>
+    <circle cx="528" cy="506" r="24" fill="#f4f1ea"/>
+    <path d="M510 490 L506 466 L526 480 Z" fill="#f4f1ea"/>
+    <path d="M534 490 L542 466 L550 492 Z" fill="#e8a33d"/>
+    <path d="M512 496 q10 -12 24 -8 q-2 14 -14 16 q-10 0 -10 -8Z" fill="#e8a33d"/>
+    <path d="M552 522 q26 -6 34 12 q-18 10 -36 2Z" fill="#4a4a4a"/>
+    <path d="M598 532 q34 -4 40 -34" fill="none" stroke="#e8a33d" stroke-width="11" stroke-linecap="round"/>
+    <circle cx="520" cy="504" r="3.5" fill="#2b3a46"/>
+    <circle cx="538" cy="502" r="3.5" fill="#2b3a46"/>
+    <path d="M526 514 q4 4 8 0" fill="none" stroke="#2b3a46" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <!-- snowflakes -->
+  <g fill="#ffffff" opacity="0.9">
+    <circle cx="80" cy="200" r="5"/><circle cx="180" cy="140" r="4"/>
+    <circle cx="560" cy="120" r="5"/><circle cx="640" cy="180" r="4"/>
+    <circle cx="940" cy="120" r="5"/><circle cx="60" cy="330" r="4"/>
+    <circle cx="700" cy="90" r="4"/><circle cx="420" cy="110" r="4"/>
+  </g>
+</svg>
