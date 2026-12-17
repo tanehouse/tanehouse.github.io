@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" font-family="Noto Sans CJK JP">
+<rect width="800" height="520" fill="#dceef7"/>
+<circle cx="690" cy="80" r="38" fill="#f7d774"/>
+<path d="M0 380 Q200 320 420 370 T800 350 V520 H0Z" fill="#eef3ee"/>
+<path d="M0 430 Q260 390 800 425 V520 H0Z" fill="#ffffff"/>
+<!-- indigo cloths -->
+<rect x="90" y="90" width="520" height="8" fill="#7a5c3e"/>
+<g>
+<path d="M120 98 h110 v150 q-55 18 -110 0Z" fill="#244a7a"/>
+<path d="M260 98 h110 v150 q-55 18 -110 0Z" fill="#2f639e"/>
+<path d="M400 98 h110 v150 q-55 18 -110 0Z" fill="#1d3d68"/>
+<circle cx="175" cy="150" r="26" fill="none" stroke="#dceef7" stroke-width="5"/>
+<circle cx="315" cy="150" r="26" fill="none" stroke="#dceef7" stroke-width="5"/>
+<circle cx="455" cy="150" r="26" fill="none" stroke="#dceef7" stroke-width="5"/>
+<path d="M130 215 q45 -22 90 0 M270 215 q45 -22 90 0 M410 215 q45 -22 90 0" fill="none" stroke="#a9c8e8" stroke-width="5"/>
+</g>
+<!-- shell mound -->
+<g fill="#f3e6cf" stroke="#b9a27e" stroke-width="3">
+<ellipse cx="610" cy="405" rx="58" ry="24"/><ellipse cx="665" cy="390" rx="48" ry="20"/>
+<ellipse cx="635" cy="372" rx="38" ry="16"/>
+</g>
+<path d="M585 405 q25 -18 50 0 M640 390 q25 -15 50 0" fill="none" stroke="#b9a27e" stroke-width="3"/>
+<text x="610" y="452" font-size="24" fill="#5a6b5a">貝塚</text>
+<!-- house character -->
+<g>
+<rect x="180" y="330" width="150" height="115" rx="10" fill="#a8d8ea" stroke="#4a7ba6" stroke-width="5"/>
+<path d="M160 335 L255 255 L350 335Z" fill="#8a5a3b"/>
+<rect x="235" y="375" width="42" height="70" fill="#6b4429"/>
+<circle cx="215" cy="365" r="7" fill="#222"/><circle cx="298" cy="365" r="7" fill="#222"/>
+<path d="M240 385 q16 12 32 0" fill="none" stroke="#222" stroke-width="4"/>
+<rect x="190" y="395" width="30" height="30" fill="#fff7cc" stroke="#4a7ba6" stroke-width="3"/>
+<rect x="292" y="395" width="30" height="30" fill="#fff7cc" stroke="#4a7ba6" stroke-width="3"/>
+</g>
+<text x="90" y="500" font-size="28" font-weight="bold" fill="#244a7a">故郷を背負って移った町</text>
+</svg>
