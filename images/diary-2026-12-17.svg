@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620">
+  <rect width="1000" height="620" fill="#dfeaf2"/>
+  <circle cx="105" cy="82" r="38" fill="#f6df9a"/>
+  <rect x="0" y="478" width="1000" height="142" fill="#f4f7f9"/>
+  <path d="M0 478 Q260 456 520 478 T1000 478 L1000 620 L0 620 Z" fill="#eef3f6"/>
+  <!-- indigo cloth on a line -->
+  <line x1="600" y1="96" x2="962" y2="78" stroke="#7a5c48" stroke-width="5" stroke-linecap="round"/>
+  <path d="M648 92 L880 84 L874 246 Q760 270 654 248 Z" fill="#2e4a7a"/>
+  <path d="M648 92 L880 84 L878 130 Q762 148 650 132 Z" fill="#3a5c92"/>
+  <g fill="#cfe0f2" opacity="0.85"><circle cx="700" cy="180" r="9"/><circle cx="762" cy="200" r="9"/><circle cx="824" cy="176" r="9"/><circle cx="730" cy="224" r="7"/><circle cx="796" cy="226" r="7"/></g>
+  <!-- house -->
+  <g>
+    <rect x="196" y="238" width="32" height="56" fill="#8a6a55"/>
+    <rect x="140" y="330" width="320" height="172" rx="8" fill="#a8d0e6"/>
+    <path d="M98 344 L300 218 L502 344 Z" fill="#5b7fa6"/>
+    <path d="M140 300 L300 218 L460 300 L442 300 L300 234 L158 300 Z" fill="#f4f7f9" opacity="0.9"/>
+    <rect x="172" y="366" width="48" height="42" rx="4" fill="#f2d98a"/>
+    <rect x="380" y="366" width="48" height="42" rx="4" fill="#f2d98a"/>
+    <circle cx="262" cy="392" r="9" fill="#2b3a46"/>
+    <circle cx="338" cy="392" r="9" fill="#2b3a46"/>
+    <path d="M284 424 Q300 436 316 424" fill="none" stroke="#2b3a46" stroke-width="5" stroke-linecap="round"/>
+    <ellipse cx="230" cy="418" rx="16" ry="9" fill="#f2b8c6" opacity="0.85"/>
+    <ellipse cx="370" cy="418" rx="16" ry="9" fill="#f2b8c6" opacity="0.85"/>
+    <rect x="278" y="446" width="44" height="56" rx="4" fill="#7a5c48"/>
+    <circle cx="312" cy="474" r="4" fill="#f2d98a"/>
+  </g>
+  <!-- crate of kiwifruit -->
+  <g>
+    <ellipse cx="560" cy="452" rx="42" ry="30" fill="#8a6a48"/>
+    <ellipse cx="622" cy="446" rx="42" ry="30" fill="#96754f"/>
+    <ellipse cx="592" cy="418" rx="42" ry="30" fill="#7d5f3e"/>
+    <ellipse cx="658" cy="420" rx="38" ry="28" fill="#8a6a48"/>
+    <circle cx="592" cy="416" r="24" fill="#9dc65a"/>
+    <circle cx="592" cy="416" r="10" fill="#eef3c8"/>
+    <g stroke="#5d7d33" stroke-width="3" stroke-linecap="round">
+      <path d="M592 416 L592 396 M592 416 L610 404 M592 416 L574 404 M592 416 L612 426 M592 416 L572 426"/>
+    </g>
+    <path d="M512 470 L706 470 L688 548 L530 548 Z" fill="#b0895c"/>
+    <path d="M520 496 L698 496 M526 522 L692 522" stroke="#8a6a48" stroke-width="6"/>
+  </g>
+  <!-- jam jars -->
+  <g>
+    <rect x="742" y="440" width="74" height="104" rx="12" fill="#cfe6d8" opacity="0.85"/>
+    <rect x="750" y="472" width="58" height="64" rx="8" fill="#7fae4c"/>
+    <rect x="738" y="424" width="82" height="20" rx="6" fill="#b3543f"/>
+    <rect x="838" y="462" width="62" height="82" rx="10" fill="#cfe6d8" opacity="0.85"/>
+    <rect x="845" y="490" width="48" height="46" rx="7" fill="#93bc58"/>
+    <rect x="834" y="448" width="70" height="18" rx="6" fill="#3a5c92"/>
+  </g>
+  <!-- Mike the calico cat -->
+  <g>
+    <path d="M404 548 Q376 532 382 500" fill="none" stroke="#d98a4b" stroke-width="11" stroke-linecap="round"/>
+    <ellipse cx="448" cy="528" rx="34" ry="30" fill="#ffffff"/>
+    <circle cx="448" cy="486" r="24" fill="#ffffff"/>
+    <path d="M430 470 L424 446 L446 462 Z" fill="#ffffff"/>
+    <path d="M462 464 L474 444 L478 470 Z" fill="#d98a4b"/>
+    <ellipse cx="434" cy="522" rx="15" ry="12" fill="#d98a4b"/>
+    <ellipse cx="462" cy="540" rx="13" ry="10" fill="#4a4a4a"/>
+    <circle cx="440" cy="484" r="3.5" fill="#2b3a46"/>
+    <circle cx="457" cy="484" r="3.5" fill="#2b3a46"/>
+    <path d="M444 494 Q449 498 454 494" fill="none" stroke="#2b3a46" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>
