@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="Noto Sans CJK JP">
+<rect width="800" height="500" fill="#dfeef5"/>
+<circle cx="680" cy="80" r="38" fill="#f6d67c"/>
+<rect y="390" width="800" height="110" fill="#ffffff"/>
+<ellipse cx="150" cy="410" rx="180" ry="26" fill="#eef6fa"/>
+<ellipse cx="650" cy="430" rx="200" ry="28" fill="#eef6fa"/>
+<!-- house -->
+<rect x="250" y="200" width="300" height="210" rx="14" fill="#a8d4e6" stroke="#4a7ba6" stroke-width="5"/>
+<polygon points="220,210 400,95 580,210" fill="#7a5a44" stroke="#5d4433" stroke-width="5" stroke-linejoin="round"/>
+<rect x="240" y="185" width="320" height="18" rx="9" fill="#ffffff"/>
+<!-- eyes windows -->
+<rect x="300" y="245" width="62" height="62" rx="10" fill="#fff7d6" stroke="#4a7ba6" stroke-width="4"/>
+<rect x="438" y="245" width="62" height="62" rx="10" fill="#fff7d6" stroke="#4a7ba6" stroke-width="4"/>
+<circle cx="331" cy="276" r="8" fill="#333"/><circle cx="469" cy="276" r="8" fill="#333"/>
+<!-- door mouth -->
+<rect x="372" y="322" width="56" height="88" rx="24" fill="#8a684c" stroke="#5d4433" stroke-width="4"/>
+<circle cx="414" cy="368" r="5" fill="#f6d67c"/>
+<!-- meter -->
+<rect x="560" y="250" width="74" height="96" rx="10" fill="#ffffff" stroke="#4a7ba6" stroke-width="4"/>
+<circle cx="597" cy="285" r="20" fill="#eef5fa" stroke="#4a7ba6" stroke-width="3"/>
+<polyline points="582,285 592,285 597,272 603,296 608,285 614,285" fill="none" stroke="#e0704f" stroke-width="3" stroke-linejoin="round"/>
+<rect x="578" y="316" width="38" height="8" rx="4" fill="#bcd6e6"/>
+<!-- pulse line from house to meter -->
+<polyline points="505,285 530,285 540,262 552,306 560,285" fill="none" stroke="#e0704f" stroke-width="4" stroke-linejoin="round"/>
+<!-- kerosene tank -->
+<rect x="120" y="320" width="78" height="88" rx="12" fill="#d95f4b" stroke="#a83f2e" stroke-width="4"/>
+<rect x="146" y="300" width="26" height="24" rx="5" fill="#a83f2e"/>
+<rect x="136" y="345" width="46" height="10" rx="5" fill="#f2a193"/>
+<!-- Mike -->
+<g>
+<ellipse cx="640" cy="408" rx="46" ry="28" fill="#ffffff" stroke="#999" stroke-width="3"/>
+<circle cx="688" cy="388" r="24" fill="#ffffff" stroke="#999" stroke-width="3"/>
+<polygon points="672,372 678,350 692,368" fill="#ffffff" stroke="#999" stroke-width="3"/>
+<polygon points="694,368 708,352 710,376" fill="#e8a25e" stroke="#999" stroke-width="3"/>
+<path d="M610 392 q18 -8 26 8 q-14 10 -26 -8" fill="#e8a25e"/>
+<path d="M648 384 q16 2 14 18 q-16 2 -14 -18" fill="#555"/>
+<circle cx="682" cy="388" r="3.5" fill="#333"/><circle cx="698" cy="388" r="3.5" fill="#333"/>
+<path d="M600 400 q-34 -6 -30 -34" fill="none" stroke="#999" stroke-width="9" stroke-linecap="round"/>
+</g>
+<!-- snow dots -->
+<g fill="#ffffff"><circle cx="90" cy="80" r="6"/><circle cx="180" cy="140" r="5"/><circle cx="620" cy="150" r="6"/><circle cx="730" cy="220" r="5"/><circle cx="60" cy="220" r="5"/></g>
+<text x="400" y="472" text-anchor="middle" font-size="24" fill="#4a7ba6">自分の脈が読めるようになった日</text>
+</svg>
