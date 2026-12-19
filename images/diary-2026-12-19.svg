@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="Noto Sans CJK JP">
+<rect width="800" height="500" fill="#dfeef5"/>
+<circle cx="690" cy="78" r="36" fill="#f6d67c"/>
+<rect y="390" width="800" height="110" fill="#ffffff"/>
+<ellipse cx="150" cy="415" rx="180" ry="24" fill="#eef6fa"/>
+<ellipse cx="650" cy="432" rx="200" ry="26" fill="#eef6fa"/>
+<!-- house -->
+<rect x="235" y="200" width="300" height="210" rx="14" fill="#a8d4e6" stroke="#4a7ba6" stroke-width="5"/>
+<polygon points="205,210 385,95 565,210" fill="#7a5a44" stroke="#5d4433" stroke-width="5" stroke-linejoin="round"/>
+<rect x="225" y="185" width="320" height="18" rx="9" fill="#ffffff"/>
+<rect x="285" y="245" width="62" height="62" rx="10" fill="#fff7d6" stroke="#4a7ba6" stroke-width="4"/>
+<rect x="423" y="245" width="62" height="62" rx="10" fill="#fff7d6" stroke="#4a7ba6" stroke-width="4"/>
+<circle cx="316" cy="276" r="8" fill="#333"/><circle cx="454" cy="276" r="8" fill="#333"/>
+<rect x="357" y="322" width="56" height="88" rx="24" fill="#8a684c" stroke="#5d4433" stroke-width="4"/>
+<circle cx="399" cy="368" r="5" fill="#f6d67c"/>
+<!-- large shell, left foreground -->
+<g>
+<path d="M42 410 Q42 302 135 296 Q228 302 228 410 Q135 432 42 410 Z" fill="#f3d9c8" stroke="#c08a6a" stroke-width="4" stroke-linejoin="round"/>
+<path d="M135 416 L58 342 M135 416 L92 312 M135 416 L135 302 M135 416 L178 312 M135 416 L212 342" stroke="#c08a6a" stroke-width="3" fill="none"/>
+<path d="M58 378 Q135 398 212 378" stroke="#c08a6a" stroke-width="3" fill="none"/>
+</g>
+<!-- overturned empty cup, right foreground -->
+<g>
+<polygon points="600,408 700,408 678,330 622,330" fill="#f6d67c" stroke="#c99a2e" stroke-width="4" stroke-linejoin="round"/>
+<rect x="640" y="300" width="20" height="32" fill="#f6d67c" stroke="#c99a2e" stroke-width="4"/>
+<ellipse cx="650" cy="296" rx="42" ry="10" fill="#f6d67c" stroke="#c99a2e" stroke-width="4"/>
+<path d="M618 378 Q650 392 682 378" stroke="#c99a2e" stroke-width="3" fill="none"/>
+</g>
+<!-- Mike sitting beside cup -->
+<g>
+<ellipse cx="735" cy="420" rx="38" ry="24" fill="#ffffff" stroke="#999" stroke-width="3"/>
+<circle cx="742" cy="392" r="22" fill="#ffffff" stroke="#999" stroke-width="3"/>
+<polygon points="726,378 732,356 746,374" fill="#ffffff" stroke="#999" stroke-width="3"/>
+<polygon points="748,374 762,358 764,382" fill="#e8a25e" stroke="#999" stroke-width="3"/>
+<path d="M712 406 q16 -8 24 6 q-12 10 -24 -6" fill="#e8a25e"/>
+<circle cx="736" cy="392" r="3.5" fill="#333"/><circle cx="752" cy="392" r="3.5" fill="#333"/>
+<path d="M702 416 q-26 -4 -24 -30" fill="none" stroke="#999" stroke-width="8" stroke-linecap="round"/>
+</g>
+<g fill="#ffffff"><circle cx="90" cy="80" r="6"/><circle cx="180" cy="140" r="5"/><circle cx="610" cy="150" r="6"/><circle cx="730" cy="220" r="5"/><circle cx="60" cy="220" r="5"/></g>
+<text x="400" y="472" text-anchor="middle" font-size="24" fill="#4a7ba6">空の杯と、眠る殻</text>
+</svg>
