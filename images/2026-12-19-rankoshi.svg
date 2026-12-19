@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" font-family="Noto Sans CJK JP">
+<rect width="1000" height="620" fill="#dceef7"/>
+<!-- Mt Yotei behind -->
+<path d="M60 430 L330 150 L600 430Z" fill="#8fb4c9"/>
+<path d="M255 228 L330 150 L405 228 L365 252 L330 232 L295 252Z" fill="#ffffff"/>
+<rect y="430" width="1000" height="190" fill="#f4f9fc"/>
+<!-- shell museum: clam-shell roof -->
+<path d="M300 430 L300 360 Q300 250 560 235 Q820 250 820 360 L820 430Z" fill="#cbb59a"/>
+<g stroke="#a98f6f" stroke-width="6" fill="none">
+<path d="M560 238 Q520 330 515 430"/>
+<path d="M560 238 Q610 330 615 430"/>
+<path d="M430 262 Q420 345 425 430"/>
+<path d="M695 262 Q705 345 700 430"/>
+</g>
+<!-- stone walls -->
+<rect x="300" y="375" width="185" height="60" fill="#9a8d7d"/>
+<rect x="635" y="375" width="185" height="60" fill="#9a8d7d"/>
+<g fill="#7d7060">
+<circle cx="340" cy="400" r="13"/><circle cx="390" cy="415" r="12"/><circle cx="440" cy="398" r="13"/>
+<circle cx="675" cy="402" r="13"/><circle cx="725" cy="416" r="12"/><circle cx="775" cy="400" r="13"/>
+</g>
+<!-- entrance -->
+<path d="M485 435 L485 375 L560 340 L635 375 L635 435Z" fill="#5d7d8c"/>
+<rect x="535" y="382" width="50" height="53" fill="#33424d"/>
+<text x="560" y="330" font-size="30" text-anchor="middle" fill="#23405c">貝の館</text>
+<!-- snow on roof -->
+<path d="M330 320 Q420 255 560 248 Q700 255 790 320 Q700 285 560 280 Q420 285 330 320Z" fill="#ffffff" opacity="0.9"/>
+<!-- closed sign -->
+<rect x="660" y="452" width="150" height="52" rx="8" fill="#ffffff" stroke="#4a7ba6" stroke-width="4"/>
+<text x="735" y="487" font-size="24" text-anchor="middle" fill="#23405c">冬期休館</text>
+<rect x="730" y="504" width="10" height="34" fill="#7a5c48"/>
+<!-- rice ears left -->
+<g stroke="#d9a441" stroke-width="6" fill="none" stroke-linecap="round">
+<path d="M120 540 Q115 460 130 405"/>
+<path d="M165 545 Q168 465 185 415"/>
+</g>
+<g fill="#e8bc5a">
+<ellipse cx="118" cy="420" rx="11" ry="20" transform="rotate(-25 118 420)"/>
+<ellipse cx="145" cy="408" rx="11" ry="20" transform="rotate(20 145 408)"/>
+<ellipse cx="172" cy="430" rx="11" ry="20" transform="rotate(-20 172 430)"/>
+<ellipse cx="198" cy="420" rx="11" ry="20" transform="rotate(25 198 420)"/>
+</g>
+<!-- house character -->
+<g>
+<rect x="150" y="440" width="96" height="84" rx="10" fill="#a8d8ea" stroke="#4a7ba6" stroke-width="5"/>
+<path d="M137 446 L198 392 L259 446Z" fill="#e07a5f" stroke="#c45f45" stroke-width="5" stroke-linejoin="round"/>
+<rect x="185" y="476" width="26" height="48" rx="4" fill="#7a5c48"/>
+<circle cx="171" cy="462" r="6" fill="#23405c"/>
+<circle cx="225" cy="462" r="6" fill="#23405c"/>
+<path d="M185 470 Q198 480 211 470" stroke="#23405c" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M150 482 Q122 470 112 448" stroke="#4a7ba6" stroke-width="9" fill="none" stroke-linecap="round"/>
+<path d="M246 482 Q272 472 282 452" stroke="#4a7ba6" stroke-width="9" fill="none" stroke-linecap="round"/>
+</g>
+<!-- small shells in snow -->
+<g fill="#f2d7c9" stroke="#d9a98c" stroke-width="4">
+<path d="M330 545 Q360 515 390 545 Q360 558 330 545Z"/>
+<path d="M420 565 Q445 540 470 565 Q445 576 420 565Z"/>
+</g>
+<g fill="#ffffff">
+<circle cx="90" cy="90" r="7"/><circle cx="760" cy="80" r="6"/><circle cx="900" cy="130" r="7"/>
+<circle cx="650" cy="130" r="5"/><circle cx="880" cy="250" r="6"/>
+</g>
+<text x="500" y="600" font-size="30" text-anchor="middle" fill="#4a7ba6">殻の家を三万集めた町</text>
+</svg>
