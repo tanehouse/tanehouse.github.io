@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620">
+<rect width="1000" height="620" fill="#dceef7"/>
+<circle cx="855" cy="95" r="48" fill="#fff3b0"/>
+<!-- Annupuri left, Yotei right -->
+<path d="M-40 470 L300 150 L640 470 Z" fill="#8fb6cc"/>
+<path d="M300 150 L215 235 L260 225 L300 260 L345 222 L390 238 Z" fill="#ffffff"/>
+<path d="M470 470 L760 130 L1050 470 Z" fill="#6f9dbd"/>
+<path d="M760 130 L675 225 L725 212 L760 248 L800 210 L850 228 Z" fill="#ffffff"/>
+<rect y="455" width="1000" height="165" fill="#ffffff"/>
+<!-- ski tracks -->
+<path d="M250 300 q40 70 -10 150" stroke="#ffffff" stroke-width="7" fill="none" stroke-linecap="round"/>
+<path d="M360 290 q-30 80 20 160" stroke="#ffffff" stroke-width="7" fill="none" stroke-linecap="round"/>
+<!-- station sign -->
+<rect x="105" y="330" width="14" height="150" fill="#7a5a3a"/>
+<rect x="35" y="275" width="180" height="72" rx="10" fill="#ffffff" stroke="#4a7ba6" stroke-width="6"/>
+<text x="125" y="325" font-family="Noto Sans CJK JP" font-size="38" font-weight="bold" fill="#33566e" text-anchor="middle">ニセコ</text>
+<!-- house character -->
+<g>
+<rect x="430" y="360" width="190" height="145" rx="12" fill="#a8d8ea" stroke="#4a7ba6" stroke-width="6"/>
+<path d="M405 368 L525 275 L645 368 Z" fill="#c96f4a" stroke="#9c4f30" stroke-width="6" stroke-linejoin="round"/>
+<path d="M405 368 L525 275 L645 368 L610 368 L525 305 L440 368 Z" fill="#ffffff" opacity="0.85"/>
+<circle cx="485" cy="425" r="11" fill="#333"/><circle cx="565" cy="425" r="11" fill="#333"/>
+<path d="M500 460 q25 20 50 0" stroke="#333" stroke-width="6" fill="none" stroke-linecap="round"/>
+<circle cx="455" cy="452" r="13" fill="#f4a9a9" opacity="0.8"/><circle cx="595" cy="452" r="13" fill="#f4a9a9" opacity="0.8"/>
+<rect x="505" y="478" width="42" height="27" fill="#7a5a3a"/>
+<!-- skis -->
+<path d="M400 535 L660 535" stroke="#d94f4f" stroke-width="10" stroke-linecap="round"/>
+<path d="M660 535 q35 -4 38 -28" stroke="#d94f4f" stroke-width="10" fill="none" stroke-linecap="round"/>
+</g>
+<!-- pine trees -->
+<g fill="#3f7d5a"><path d="M760 500 l35-95 35 95z"/><path d="M820 515 l30-80 30 80z"/><path d="M90 520 l28-75 28 75z"/></g>
+<g fill="#ffffff"><circle cx="150" cy="110" r="6"/><circle cx="300" cy="70" r="5"/><circle cx="520" cy="100" r="6"/><circle cx="680" cy="60" r="5"/><circle cx="920" cy="210" r="6"/><circle cx="60" cy="200" r="5"/></g>
+</svg>
