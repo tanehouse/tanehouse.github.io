@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="Noto Sans CJK JP">
+<rect width="800" height="500" fill="#dfeef5"/>
+<circle cx="690" cy="78" r="36" fill="#f6d67c"/>
+<rect y="390" width="800" height="110" fill="#ffffff"/>
+<ellipse cx="160" cy="420" rx="190" ry="24" fill="#eef6fa"/>
+<ellipse cx="650" cy="435" rx="200" ry="26" fill="#eef6fa"/>
+<!-- wind -->
+<g stroke="#7fb3cc" stroke-width="5" fill="none" stroke-linecap="round">
+<path d="M40 120 Q150 95 240 120 Q300 136 330 112"/>
+<path d="M30 170 Q130 150 210 170"/>
+<path d="M560 150 Q650 130 740 152"/>
+</g>
+<!-- house -->
+<rect x="235" y="200" width="300" height="210" rx="14" fill="#a8d4e6" stroke="#4a7ba6" stroke-width="5"/>
+<polygon points="205,210 385,95 565,210" fill="#7a5a44" stroke="#5d4433" stroke-width="5" stroke-linejoin="round"/>
+<rect x="225" y="185" width="320" height="18" rx="9" fill="#ffffff"/>
+<!-- shoji window: left old with hole, right new -->
+<g>
+<rect x="272" y="240" width="104" height="104" fill="#fdf6e0" stroke="#8a684c" stroke-width="5"/>
+<path d="M272 275 H376 M272 310 H376 M307 240 V344 M342 240 V344" stroke="#c9a87c" stroke-width="3"/>
+<circle cx="290" cy="326" r="11" fill="#a8d4e6" stroke="#8a684c" stroke-width="2"/>
+<rect x="394" y="240" width="104" height="104" fill="#ffffff" stroke="#8a684c" stroke-width="5"/>
+<path d="M394 275 H498 M394 310 H498 M429 240 V344 M464 240 V344" stroke="#c9a87c" stroke-width="3"/>
+</g>
+<circle cx="324" cy="262" r="7" fill="#333"/><circle cx="446" cy="262" r="7" fill="#333"/>
+<rect x="360" y="356" width="50" height="54" rx="20" fill="#8a684c" stroke="#5d4433" stroke-width="4"/>
+<!-- thermometer -->
+<g>
+<rect x="618" y="210" width="34" height="150" rx="17" fill="#ffffff" stroke="#4a7ba6" stroke-width="4"/>
+<rect x="628" y="300" width="14" height="48" rx="7" fill="#5b9bd5"/>
+<circle cx="635" cy="372" r="24" fill="#5b9bd5" stroke="#4a7ba6" stroke-width="4"/>
+<path d="M652 300 H682" stroke="#d9534f" stroke-width="4"/>
+<text x="688" y="308" font-size="26" fill="#d9534f" font-weight="bold">-4℃</text>
+</g>
+<!-- Mike -->
+<g>
+<ellipse cx="150" cy="392" rx="46" ry="30" fill="#ffffff" stroke="#999" stroke-width="3"/>
+<circle cx="112" cy="362" r="26" fill="#ffffff" stroke="#999" stroke-width="3"/>
+<polygon points="92,346 98,322 114,340" fill="#e8a13c"/>
+<polygon points="116,340 132,322 136,348" fill="#666"/>
+<path d="M140 375 Q175 360 185 385 Q160 398 140 392 Z" fill="#e8a13c"/>
+<path d="M104 362 h.1 M122 362 h.1" stroke="#333" stroke-width="5" stroke-linecap="round"/>
+<path d="M194 390 Q232 378 228 348" stroke="#e8a13c" stroke-width="9" fill="none" stroke-linecap="round"/>
+</g>
+<text x="400" y="472" font-size="24" fill="#4a7ba6" text-anchor="middle">障子が半分新しくなった日</text>
+</svg>
