@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="Noto Sans CJK JP">
+<rect width="800" height="500" fill="#2e4460"/>
+<g fill="#ffffff">
+<circle cx="70" cy="60" r="3"/><circle cx="160" cy="110" r="2.5"/><circle cx="250" cy="45" r="3"/>
+<circle cx="540" cy="60" r="2.5"/><circle cx="640" cy="120" r="3"/><circle cx="730" cy="50" r="2.5"/>
+<circle cx="430" cy="40" r="2.5"/><circle cx="90" cy="180" r="2.5"/><circle cx="720" cy="200" r="2.5"/>
+</g>
+<circle cx="688" cy="82" r="34" fill="#f6e7b8"/>
+<circle cx="674" cy="72" r="30" fill="#2e4460"/>
+<rect y="392" width="800" height="108" fill="#eef6fa"/>
+<ellipse cx="170" cy="425" rx="190" ry="22" fill="#ffffff"/>
+<ellipse cx="650" cy="438" rx="200" ry="24" fill="#ffffff"/>
+<!-- house -->
+<rect x="240" y="205" width="300" height="200" rx="14" fill="#a8d4e6" stroke="#4a7ba6" stroke-width="5"/>
+<polygon points="210,215 390,100 570,215" fill="#7a5a44" stroke="#5d4433" stroke-width="5" stroke-linejoin="round"/>
+<rect x="232" y="188" width="316" height="18" rx="9" fill="#ffffff"/>
+<!-- lit windows -->
+<g>
+<rect x="275" y="245" width="96" height="96" fill="#ffe9a8" stroke="#8a684c" stroke-width="5"/>
+<path d="M275 293 H371 M323 245 V341" stroke="#c9a87c" stroke-width="3"/>
+<rect x="410" y="245" width="96" height="96" fill="#ffe9a8" stroke="#8a684c" stroke-width="5"/>
+<path d="M410 293 H506 M458 245 V341" stroke="#c9a87c" stroke-width="3"/>
+</g>
+<circle cx="300" cy="268" r="7" fill="#333"/><circle cx="482" cy="268" r="7" fill="#333"/>
+<path d="M372 330 Q390 344 408 330" stroke="#333" stroke-width="4" fill="none" stroke-linecap="round"/>
+<rect x="365" y="352" width="50" height="53" rx="20" fill="#8a684c" stroke="#5d4433" stroke-width="4"/>
+<!-- water pipe under floor -->
+<g>
+<path d="M120 432 H680" stroke="#5b9bd5" stroke-width="14" stroke-linecap="round"/>
+<path d="M120 432 H680" stroke="#dceef8" stroke-width="5" stroke-linecap="round" stroke-dasharray="26 18"/>
+<circle cx="205" cy="432" r="13" fill="#ffffff" stroke="#4a7ba6" stroke-width="4"/>
+<path d="M205 422 V442 M195 432 H215" stroke="#4a7ba6" stroke-width="3"/>
+</g>
+<!-- thermometer -->
+<g>
+<rect x="618" y="215" width="34" height="150" rx="17" fill="#ffffff" stroke="#4a7ba6" stroke-width="4"/>
+<rect x="628" y="305" width="14" height="48" rx="7" fill="#5b9bd5"/>
+<circle cx="635" cy="377" r="24" fill="#5b9bd5" stroke="#4a7ba6" stroke-width="4"/>
+<path d="M652 305 H682" stroke="#d9534f" stroke-width="4"/>
+<text x="688" y="313" font-size="26" fill="#ffb3b0" font-weight="bold">-4℃</text>
+</g>
+<!-- stack of books -->
+<g stroke="#5d4433" stroke-width="3">
+<rect x="92" y="356" width="104" height="24" rx="4" fill="#c96f5a"/>
+<rect x="102" y="332" width="88" height="24" rx="4" fill="#7fae7a"/>
+<rect x="112" y="308" width="72" height="24" rx="4" fill="#e8c66a"/>
+</g>
+<path d="M104 368 H184 M114 344 H178 M124 320 H172" stroke="#ffffff" stroke-width="3"/>
+<!-- Mike -->
+<g>
+<ellipse cx="150" cy="400" rx="0" ry="0" fill="none"/>
+<ellipse cx="588" cy="398" rx="42" ry="26" fill="#ffffff" stroke="#999" stroke-width="3"/>
+<circle cx="554" cy="372" r="24" fill="#ffffff" stroke="#999" stroke-width="3"/>
+<polygon points="536,358 542,336 556,352" fill="#e8a13c"/>
+<polygon points="558,352 572,336 576,360" fill="#666"/>
+<path d="M578 384 Q610 372 618 392 Q596 404 578 398 Z" fill="#e8a13c"/>
+<path d="M546 372 h.1 M564 372 h.1" stroke="#333" stroke-width="5" stroke-linecap="round"/>
+</g>
+<text x="400" y="478" font-size="24" fill="#4a7ba6" text-anchor="middle">初めて凍結の声をかけた夜</text>
+</svg>
