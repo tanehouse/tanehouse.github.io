@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" width="1000" height="620">
+  <rect width="1000" height="620" fill="#eaf3f8"/>
+  <!-- snow ground -->
+  <rect y="470" width="1000" height="150" fill="#ffffff"/>
+  <ellipse cx="180" cy="500" rx="220" ry="26" fill="#f2f7fa"/>
+  <ellipse cx="820" cy="515" rx="240" ry="28" fill="#f2f7fa"/>
+  <!-- distant hill / spring stream on right -->
+  <path d="M700 470 Q830 380 1000 430 L1000 470 Z" fill="#cfe3ee"/>
+  <path d="M760 620 Q800 540 780 485 Q820 540 850 620 Z" fill="#9fd0e8"/>
+  <path d="M795 620 Q815 555 805 500" stroke="#ffffff" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <!-- house body : light blue wall -->
+  <rect x="230" y="240" width="420" height="240" rx="8" fill="#a8d4ea"/>
+  <rect x="230" y="240" width="420" height="240" rx="8" fill="none" stroke="#6fa8c8" stroke-width="4"/>
+  <!-- roof with wide eaves -->
+  <path d="M180 255 L440 110 L700 255 Z" fill="#7a5a44"/>
+  <path d="M180 255 L440 110 L700 255 L660 255 L440 140 L220 255 Z" fill="#8d6b52"/>
+  <rect x="175" y="248" width="530" height="18" rx="8" fill="#6b4e38"/>
+  <!-- snow on roof -->
+  <path d="M300 190 L440 112 L580 190 L545 190 L440 132 L335 190 Z" fill="#ffffff" opacity="0.9"/>
+  <!-- windows -->
+  <rect x="285" y="300" width="95" height="95" rx="8" fill="#fff3c9" stroke="#6fa8c8" stroke-width="5"/>
+  <line x1="332" y1="300" x2="332" y2="395" stroke="#6fa8c8" stroke-width="4"/>
+  <line x1="285" y1="347" x2="380" y2="347" stroke="#6fa8c8" stroke-width="4"/>
+  <rect x="500" y="300" width="95" height="95" rx="8" fill="#fff3c9" stroke="#6fa8c8" stroke-width="5"/>
+  <line x1="547" y1="300" x2="547" y2="395" stroke="#6fa8c8" stroke-width="4"/>
+  <line x1="500" y1="347" x2="595" y2="347" stroke="#6fa8c8" stroke-width="4"/>
+  <!-- door -->
+  <rect x="405" y="370" width="70" height="110" rx="6" fill="#7a5a44"/>
+  <circle cx="462" cy="428" r="5" fill="#f2c94c"/>
+  <!-- house face (eyes on wall) -->
+  <circle cx="332" cy="275" r="7" fill="#33566e"/>
+  <circle cx="548" cy="275" r="7" fill="#33566e"/>
+  <path d="M425 282 Q440 292 455 282" stroke="#33566e" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <!-- duck hanging under right eave -->
+  <line x1="655" y1="266" x2="655" y2="320" stroke="#8a8a8a" stroke-width="4"/>
+  <ellipse cx="655" cy="355" rx="34" ry="44" fill="#b08968"/>
+  <path d="M628 335 Q655 315 682 335 Q670 390 655 398 Q640 390 628 335Z" fill="#96755a"/>
+  <circle cx="655" cy="318" r="17" fill="#7f9c6a"/>
+  <path d="M668 318 L692 325 L668 333 Z" fill="#f2a541"/>
+  <circle cx="660" cy="314" r="3.5" fill="#222"/>
+  <!-- Mike the calico looking up -->
+  <g>
+    <ellipse cx="700" cy="492" rx="52" ry="34" fill="#ffffff" stroke="#cccccc" stroke-width="2"/>
+    <path d="M665 470 Q690 455 705 478 Q685 495 665 490Z" fill="#e8913a"/>
+    <path d="M705 462 Q735 470 728 498 Q705 500 700 480Z" fill="#444444"/>
+    <circle cx="652" cy="462" r="28" fill="#ffffff" stroke="#cccccc" stroke-width="2"/>
+    <path d="M632 445 L626 420 L650 436Z" fill="#ffffff" stroke="#cccccc" stroke-width="2"/>
+    <path d="M668 440 L680 418 L684 444Z" fill="#e8913a"/>
+    <circle cx="642" cy="458" r="4" fill="#222"/>
+    <circle cx="664" cy="456" r="4" fill="#222"/>
+    <path d="M650 470 Q655 474 660 470" stroke="#c26" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M748 485 Q790 470 782 430" stroke="#e8913a" stroke-width="13" fill="none" stroke-linecap="round"/>
+    <rect x="668" y="512" width="14" height="26" rx="6" fill="#ffffff" stroke="#cccccc"/>
+    <rect x="712" y="512" width="14" height="26" rx="6" fill="#ffffff" stroke="#cccccc"/>
+  </g>
+  <!-- falling snow -->
+  <g fill="#ffffff">
+    <circle cx="90" cy="90" r="7"/><circle cx="180" cy="150" r="6"/><circle cx="760" cy="90" r="7"/>
+    <circle cx="880" cy="160" r="6"/><circle cx="120" cy="280" r="6"/><circle cx="920" cy="300" r="7"/>
+    <circle cx="820" cy="240" r="5"/><circle cx="60" cy="400" r="6"/>
+  </g>
+  <text x="500" y="590" text-anchor="middle" font-family="Noto Sans CJK JP" font-size="30" fill="#4a7ba6">軒下で待つ時間</text>
+</svg>
