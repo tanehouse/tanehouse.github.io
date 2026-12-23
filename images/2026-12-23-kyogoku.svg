@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620">
+<rect width="1000" height="620" fill="#dceef7"/>
+<circle cx="895" cy="80" r="40" fill="#fff3b0"/>
+<!-- Mt Yotei, left background -->
+<path d="M-60 470 L250 130 L560 470 Z" fill="#8fb6cf"/>
+<path d="M250 130 L170 235 L215 218 L250 255 L285 216 L332 238 Z" fill="#ffffff"/>
+<!-- snowy ground -->
+<rect y="455" width="1000" height="165" fill="#ffffff"/>
+<!-- spring: mossy rocks and falling water, right -->
+<g>
+<ellipse cx="745" cy="500" rx="235" ry="72" fill="#bfe3ef"/>
+<path d="M565 500 q60 -28 120 0 t120 0 t120 0" stroke="#5aa7c7" stroke-width="7" fill="none" stroke-linecap="round"/>
+<path d="M590 535 q60 -24 120 0 t120 0 t110 0" stroke="#8fc9de" stroke-width="6" fill="none" stroke-linecap="round"/>
+<g fill="#6a9a4f">
+<ellipse cx="650" cy="445" rx="72" ry="42"/>
+<ellipse cx="765" cy="432" rx="82" ry="48"/>
+<ellipse cx="880" cy="450" rx="70" ry="40"/>
+</g>
+<g fill="#8fbf6a">
+<ellipse cx="625" cy="428" rx="34" ry="18"/>
+<ellipse cx="745" cy="412" rx="40" ry="20"/>
+<ellipse cx="862" cy="432" rx="32" ry="17"/>
+</g>
+<g stroke="#eaf7fc" stroke-width="11" stroke-linecap="round" fill="none">
+<path d="M660 452 q-4 34 -16 52"/>
+<path d="M765 448 q0 34 -8 56"/>
+<path d="M872 456 q4 30 -4 48"/>
+</g>
+<!-- water taps -->
+<g stroke="#7a8a94" stroke-width="9" stroke-linecap="round" fill="none">
+<path d="M650 405 h34"/>
+<path d="M755 392 h34"/>
+<path d="M862 408 h34"/>
+</g>
+</g>
+<!-- town sign -->
+<rect x="82" y="360" width="12" height="125" fill="#7a5a3a"/>
+<rect x="22" y="298" width="135" height="68" rx="10" fill="#ffffff" stroke="#4a7ba6" stroke-width="6"/>
+<text x="90" y="344" font-family="Noto Sans CJK JP" font-size="36" font-weight="bold" fill="#33566e" text-anchor="middle">京極</text>
+<!-- house character holding a cup -->
+<g>
+<rect x="255" y="335" width="205" height="155" rx="12" fill="#a8d8ea" stroke="#4a7ba6" stroke-width="6"/>
+<path d="M228 343 L358 245 L488 343 Z" fill="#c96f4a" stroke="#a6532f" stroke-width="6" stroke-linejoin="round"/>
+<path d="M268 318 L358 252 L448 318 L425 318 L358 272 L291 318 Z" fill="#ffffff"/>
+<circle cx="322" cy="395" r="9" fill="#33566e"/>
+<circle cx="395" cy="395" r="9" fill="#33566e"/>
+<path d="M338 430 q20 16 42 0" stroke="#33566e" stroke-width="6" fill="none" stroke-linecap="round"/>
+<rect x="282" y="440" width="34" height="34" rx="5" fill="#ffffff" stroke="#4a7ba6" stroke-width="4"/>
+<rect x="402" y="440" width="34" height="34" rx="5" fill="#ffffff" stroke="#4a7ba6" stroke-width="4"/>
+<!-- arm toward the spring, with a cup -->
+<path d="M460 425 q55 10 82 -22" stroke="#4a7ba6" stroke-width="11" fill="none" stroke-linecap="round"/>
+<path d="M535 392 h44 l-7 34 h-30 Z" fill="#ffffff" stroke="#4a7ba6" stroke-width="5" stroke-linejoin="round"/>
+<path d="M540 402 h34" stroke="#5aa7c7" stroke-width="6" stroke-linecap="round"/>
+<!-- feet -->
+<ellipse cx="305" cy="505" rx="30" ry="13" fill="#33566e"/>
+<ellipse cx="415" cy="505" rx="30" ry="13" fill="#33566e"/>
+</g>
+<!-- falling snow -->
+<g fill="#ffffff">
+<circle cx="140" cy="120" r="7"/><circle cx="470" cy="90" r="6"/><circle cx="620" cy="150" r="7"/>
+<circle cx="760" cy="95" r="6"/><circle cx="540" cy="215" r="5"/><circle cx="90" cy="220" r="6"/>
+</g>
+</svg>
