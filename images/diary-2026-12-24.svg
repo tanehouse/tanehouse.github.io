@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" width="1000" height="620">
+  <rect width="1000" height="620" fill="#22354d"/>
+  <!-- stars -->
+  <g fill="#f7e8b0">
+    <circle cx="90" cy="80" r="4"/><circle cx="200" cy="150" r="3"/><circle cx="330" cy="60" r="3.5"/>
+    <circle cx="560" cy="70" r="3"/><circle cx="120" cy="240" r="3"/><circle cx="640" cy="150" r="2.5"/>
+    <path d="M455 55 l6 16 16 6 -16 6 -6 16 -6 -16 -16 -6 16 -6 Z"/>
+  </g>
+  <!-- moon -->
+  <circle cx="130" cy="110" r="38" fill="#f5ecd2"/>
+  <circle cx="148" cy="98" r="32" fill="#22354d"/>
+  <!-- snow ground -->
+  <rect y="470" width="1000" height="150" fill="#eef4f8"/>
+  <ellipse cx="200" cy="505" rx="240" ry="26" fill="#ffffff"/>
+  <ellipse cx="820" cy="520" rx="250" ry="28" fill="#ffffff"/>
+  <!-- approaching rain-snow cloud, right -->
+  <g fill="#5d7186">
+    <ellipse cx="845" cy="150" rx="120" ry="52"/>
+    <ellipse cx="770" cy="175" rx="80" ry="42"/>
+    <ellipse cx="920" cy="178" rx="85" ry="44"/>
+  </g>
+  <g stroke="#a9cbe4" stroke-width="6" stroke-linecap="round">
+    <line x1="760" y1="245" x2="745" y2="285"/><line x1="830" y1="250" x2="815" y2="290"/>
+    <line x1="900" y1="245" x2="885" y2="285"/><line x1="795" y1="320" x2="780" y2="360"/>
+    <line x1="870" y1="325" x2="855" y2="365"/>
+  </g>
+  <g fill="#ffffff">
+    <circle cx="795" cy="265" r="6"/><circle cx="865" cy="275" r="6"/><circle cx="935" cy="260" r="6"/>
+    <circle cx="830" cy="345" r="6"/><circle cx="905" cy="350" r="6"/>
+  </g>
+  <!-- house body : light blue wall -->
+  <rect x="230" y="250" width="420" height="230" rx="8" fill="#a8d4ea"/>
+  <rect x="230" y="250" width="420" height="230" rx="8" fill="none" stroke="#6fa8c8" stroke-width="4"/>
+  <!-- roof with wide eaves -->
+  <path d="M180 262 L440 118 L700 262 Z" fill="#7a5a44"/>
+  <path d="M300 196 L440 120 L580 196 L545 196 L440 140 L335 196 Z" fill="#ffffff" opacity="0.92"/>
+  <rect x="175" y="255" width="530" height="18" rx="8" fill="#6b4e38"/>
+  <!-- lit windows -->
+  <rect x="285" y="310" width="95" height="95" rx="8" fill="#ffe9a8" stroke="#6fa8c8" stroke-width="5"/>
+  <line x1="332" y1="310" x2="332" y2="405" stroke="#6fa8c8" stroke-width="4"/>
+  <line x1="285" y1="357" x2="380" y2="357" stroke="#6fa8c8" stroke-width="4"/>
+  <rect x="500" y="310" width="95" height="95" rx="8" fill="#ffe9a8" stroke="#6fa8c8" stroke-width="5"/>
+  <line x1="547" y1="310" x2="547" y2="405" stroke="#6fa8c8" stroke-width="4"/>
+  <line x1="500" y1="357" x2="595" y2="357" stroke="#6fa8c8" stroke-width="4"/>
+  <!-- Mike silhouette in right window -->
+  <g fill="#4a3b30">
+    <ellipse cx="548" cy="392" rx="30" ry="16"/>
+    <circle cx="548" cy="366" r="17"/>
+    <path d="M535 356 L531 340 L545 350 Z"/>
+    <path d="M561 356 L565 340 L551 350 Z"/>
+    <path d="M575 390 Q595 378 590 360" stroke="#4a3b30" stroke-width="7" fill="none" stroke-linecap="round"/>
+  </g>
+  <!-- door with small wreath -->
+  <rect x="405" y="375" width="70" height="105" rx="6" fill="#7a5a44"/>
+  <circle cx="440" cy="412" r="17" fill="none" stroke="#5d8a5a" stroke-width="9"/>
+  <circle cx="440" cy="395" r="5" fill="#c94f4f"/>
+  <circle cx="462" cy="432" r="5" fill="#f2c94c"/>
+  <!-- house face -->
+  <circle cx="332" cy="287" r="7" fill="#33566e"/>
+  <circle cx="548" cy="287" r="7" fill="#33566e"/>
+  <path d="M425 292 Q440 302 455 292" stroke="#33566e" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <!-- warm light spill on snow -->
+  <ellipse cx="440" cy="505" rx="210" ry="20" fill="#ffe9a8" opacity="0.45"/>
+</svg>
