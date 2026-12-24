@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620">
+<rect width="1000" height="620" fill="#dceef7"/>
+<circle cx="90" cy="78" r="38" fill="#fff3b0"/>
+<!-- Mt Yotei background right -->
+<path d="M470 470 L760 130 L1050 470 Z" fill="#8fb6cf"/>
+<path d="M760 130 L682 232 L726 216 L760 252 L796 214 L840 236 Z" fill="#ffffff"/>
+<!-- snowy field -->
+<rect y="455" width="1000" height="165" fill="#ffffff"/>
+<g stroke="#cfe3ee" stroke-width="8" stroke-linecap="round" fill="none">
+<path d="M40 540 q220 -26 440 0 t480 0"/>
+<path d="M20 585 q240 -24 480 0 t480 0"/>
+</g>
+<!-- asparagus spears in the snow, left foreground -->
+<g>
+<g stroke-linecap="round">
+<path d="M120 545 L120 430" stroke="#5a9a4a" stroke-width="17"/>
+<path d="M185 552 L185 415" stroke="#6fb35c" stroke-width="17"/>
+<path d="M250 545 L250 445" stroke="#eef3e4" stroke-width="17"/>
+</g>
+<g fill="#3f7d34">
+<path d="M120 398 L104 442 L136 442 Z"/>
+<path d="M185 382 L168 428 L202 428 Z"/>
+</g>
+<path d="M250 414 L234 456 L266 456 Z" fill="#d9e2c8"/>
+<g stroke="#3f7d34" stroke-width="5" stroke-linecap="round">
+<path d="M108 470 l24 -12"/><path d="M108 500 l24 -12"/>
+<path d="M173 455 l24 -12"/><path d="M173 488 l24 -12"/>
+</g>
+<ellipse cx="185" cy="552" rx="130" ry="20" fill="#eef6fb"/>
+</g>
+<!-- town sign -->
+<rect x="845" y="378" width="12" height="110" fill="#7a5a3a"/>
+<rect x="770" y="316" width="162" height="68" rx="10" fill="#ffffff" stroke="#4a7ba6" stroke-width="6"/>
+<text x="851" y="362" font-family="Noto Sans CJK JP" font-size="34" font-weight="bold" fill="#33566e" text-anchor="middle">喜茂別</text>
+<!-- house character holding an ageimo skewer -->
+<g>
+<rect x="400" y="340" width="205" height="155" rx="12" fill="#a8d8ea" stroke="#4a7ba6" stroke-width="6"/>
+<path d="M373 348 L503 250 L633 348 Z" fill="#c96f4a" stroke="#a8552f" stroke-width="6" stroke-linejoin="round"/>
+<path d="M430 300 L503 250 L576 300 L545 292 L503 318 L461 292 Z" fill="#ffffff"/>
+<circle cx="465" cy="405" r="10" fill="#33566e"/>
+<circle cx="542" cy="405" r="10" fill="#33566e"/>
+<path d="M478 440 q25 20 50 0" stroke="#33566e" stroke-width="7" fill="none" stroke-linecap="round"/>
+<circle cx="435" cy="432" r="13" fill="#f4b8c1" opacity="0.8"/>
+<circle cx="572" cy="432" r="13" fill="#f4b8c1" opacity="0.8"/>
+<!-- arm to the skewer -->
+<path d="M605 430 q55 6 78 -28" stroke="#4a7ba6" stroke-width="13" fill="none" stroke-linecap="round"/>
+<!-- ageimo skewer: three fried potatoes -->
+<path d="M690 470 L716 300" stroke="#b98a52" stroke-width="8" stroke-linecap="round"/>
+<circle cx="712" cy="330" r="30" fill="#d99a4e" stroke="#b5772e" stroke-width="5"/>
+<circle cx="702" cy="392" r="32" fill="#e2a85c" stroke="#b5772e" stroke-width="5"/>
+<circle cx="693" cy="452" r="30" fill="#d99a4e" stroke="#b5772e" stroke-width="5"/>
+<g stroke="#ffffff" stroke-width="5" stroke-linecap="round" fill="none" opacity="0.85">
+<path d="M672 292 q8 -16 0 -30"/><path d="M712 288 q8 -16 0 -30"/><path d="M748 294 q8 -16 0 -30"/>
+</g>
+<!-- feet in snow -->
+<ellipse cx="450" cy="505" rx="34" ry="13" fill="#4a7ba6"/>
+<ellipse cx="558" cy="505" rx="34" ry="13" fill="#4a7ba6"/>
+</g>
+</svg>
