@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Noto Sans CJK JP">
+  <rect x="0" y="0" width="800" height="450" fill="#1d2b4f"/>
+  <!-- stars -->
+  <g fill="#f5f0d8">
+    <circle cx="70" cy="60" r="3"/><circle cx="180" cy="40" r="2.5"/><circle cx="300" cy="70" r="3"/>
+    <circle cx="470" cy="45" r="2.5"/><circle cx="590" cy="80" r="3"/><circle cx="720" cy="50" r="2.5"/>
+    <circle cx="130" cy="120" r="2"/><circle cx="660" cy="130" r="2"/><circle cx="400" cy="110" r="2"/>
+  </g>
+  <!-- moon -->
+  <circle cx="700" cy="80" r="34" fill="#f7e9b8"/>
+  <circle cx="682" cy="70" r="30" fill="#1d2b4f"/>
+  <!-- snow ground -->
+  <path d="M0 360 Q200 335 420 355 Q640 375 800 350 L800 450 L0 450 Z" fill="#eef3f8"/>
+  <!-- pine tree left -->
+  <g>
+    <rect x="88" y="330" width="14" height="42" fill="#6b4a2f"/>
+    <polygon points="95,180 45,275 145,275" fill="#2e5d4b"/>
+    <polygon points="95,225 35,330 155,330" fill="#35705a"/>
+    <polygon points="95,180 70,225 120,225" fill="#eef3f8" opacity="0.85"/>
+  </g>
+  <!-- house -->
+  <g>
+    <!-- chimney + smoke -->
+    <rect x="512" y="150" width="30" height="62" fill="#8a5a44"/>
+    <circle cx="535" cy="128" r="13" fill="#cfd8e3" opacity="0.8"/>
+    <circle cx="552" cy="104" r="17" fill="#cfd8e3" opacity="0.6"/>
+    <circle cx="575" cy="76" r="21" fill="#cfd8e3" opacity="0.45"/>
+    <!-- walls -->
+    <rect x="250" y="240" width="300" height="145" fill="#a8d8ea"/>
+    <!-- roof with snow -->
+    <polygon points="225,245 400,140 575,245" fill="#4a3b52"/>
+    <polygon points="225,245 400,140 575,245 545,245 400,162 255,245" fill="#eef3f8"/>
+    <!-- door -->
+    <rect x="452" y="300" width="58" height="85" rx="4" fill="#7a4a35"/>
+    <circle cx="500" cy="345" r="4" fill="#f7e9b8"/>
+    <!-- warm window with Mike -->
+    <rect x="292" y="282" width="104" height="80" rx="6" fill="#ffd98a"/>
+    <rect x="292" y="282" width="104" height="80" rx="6" fill="none" stroke="#7a4a35" stroke-width="6"/>
+    <line x1="344" y1="282" x2="344" y2="362" stroke="#7a4a35" stroke-width="5"/>
+    <!-- cat silhouette in left pane -->
+    <g fill="#3a3238">
+      <ellipse cx="320" cy="348" rx="17" ry="14"/>
+      <circle cx="320" cy="324" r="12"/>
+      <polygon points="311,316 313,303 321,313"/>
+      <polygon points="329,316 327,303 319,313"/>
+      <path d="M336 352 Q352 348 350 332" stroke="#3a3238" stroke-width="6" fill="none" stroke-linecap="round"/>
+    </g>
+    <!-- calico patch hint -->
+    <circle cx="314" cy="320" r="5" fill="#c97b3f"/>
+    <!-- eyes of the house under the eaves -->
+    <circle cx="400" cy="222" r="7" fill="#26324a"/>
+    <circle cx="438" cy="222" r="7" fill="#26324a"/>
+    <path d="M408 240 Q419 247 430 240" stroke="#26324a" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <!-- icicles -->
+    <g fill="#cfe6f5">
+      <polygon points="258,248 266,248 262,272"/>
+      <polygon points="540,248 548,248 544,276"/>
+      <polygon points="562,248 570,248 566,268"/>
+    </g>
+  </g>
+  <!-- thermometer -->
+  <g>
+    <rect x="648" y="215" width="26" height="130" rx="13" fill="#f4f6f6"/>
+    <rect x="656" y="305" width="10" height="34" rx="5" fill="#5b8fd6"/>
+    <circle cx="661" cy="352" r="20" fill="#f4f6f6"/>
+    <circle cx="661" cy="352" r="13" fill="#5b8fd6"/>
+    <g stroke="#9aa7b5" stroke-width="3">
+      <line x1="674" y1="240" x2="688" y2="240"/>
+      <line x1="674" y1="270" x2="688" y2="270"/>
+      <line x1="674" y1="300" x2="688" y2="300"/>
+    </g>
+    <text x="640" y="205" font-size="30" fill="#dbe7f5" font-weight="bold">-6℃</text>
+  </g>
+  <!-- falling snow -->
+  <g fill="#ffffff" opacity="0.9">
+    <circle cx="210" cy="150" r="4"/><circle cx="620" cy="180" r="4"/><circle cx="350" cy="90" r="3.5"/>
+    <circle cx="160" cy="250" r="3.5"/><circle cx="730" cy="250" r="4"/><circle cx="60" cy="320" r="3.5"/>
+  </g>
+  <!-- footprints in snow -->
+  <g fill="#cfdce8">
+    <ellipse cx="500" cy="405" rx="10" ry="5"/>
+    <ellipse cx="540" cy="418" rx="10" ry="5"/>
+    <ellipse cx="585" cy="406" rx="10" ry="5"/>
+  </g>
+</svg>
