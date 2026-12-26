@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620">
+<rect width="1000" height="620" fill="#dceef7"/>
+<circle cx="90" cy="78" r="38" fill="#fff3b0"/>
+<path d="M0 470 L220 300 L430 430 L640 280 L1000 450 L1000 620 L0 620 Z" fill="#b9d2c4"/>
+<rect y="470" width="1000" height="150" fill="#ffffff"/>
+<g fill="#7fa38d"><path d="M80 470 l35-110 35 110Z"/><path d="M850 470 l40-130 40 130Z"/><path d="M910 470 l32-100 32 100Z"/></g>
+<!-- old wooden school, right -->
+<g>
+<rect x="585" y="330" width="360" height="145" fill="#c9a877" stroke="#8a6b45" stroke-width="5"/>
+<path d="M565 335 L765 245 L965 335 Z" fill="#7a5a3a"/>
+<path d="M565 335 L765 245 L965 335 L925 330 L765 262 L605 330 Z" fill="#ffffff"/>
+<g fill="#ffe6a3" stroke="#8a6b45" stroke-width="4">
+<rect x="615" y="365" width="44" height="62"/><rect x="685" y="365" width="44" height="62"/>
+<rect x="800" y="365" width="44" height="62"/><rect x="870" y="365" width="44" height="62"/>
+</g>
+<rect x="742" y="385" width="46" height="90" fill="#8a6b45"/>
+</g>
+<!-- white marble E sculpture left foreground -->
+<g fill="#f7f5ee" stroke="#b9b4a4" stroke-width="5" stroke-linejoin="round">
+<path d="M70 545 L300 545 L255 470 L115 470 Z"/>
+<path d="M115 470 L255 470 L240 440 L130 440 Z"/>
+<path d="M150 440 L185 440 L195 505 L160 505 Z" fill="#e8e3d5"/>
+<path d="M205 440 L240 440 L255 505 L220 505 Z" fill="#e8e3d5"/>
+</g>
+<!-- sign -->
+<rect x="878" y="150" width="10" height="90" fill="#7a5a3a"/>
+<rect x="812" y="92" width="142" height="62" rx="10" fill="#ffffff" stroke="#4a7ba6" stroke-width="6"/>
+<text x="883" y="135" font-family="Noto Sans CJK JP" font-size="34" font-weight="bold" fill="#33566e" text-anchor="middle">美唄</text>
+<!-- house character -->
+<g>
+<rect x="330" y="350" width="200" height="150" rx="12" fill="#a8d8ea" stroke="#4a7ba6" stroke-width="6"/>
+<path d="M305 358 L430 262 L555 358 Z" fill="#c96f4a" stroke="#a8552f" stroke-width="6" stroke-linejoin="round"/>
+<path d="M362 308 L430 262 L498 308 L468 300 L430 326 L392 300 Z" fill="#ffffff"/>
+<circle cx="393" cy="412" r="10" fill="#33566e"/>
+<circle cx="467" cy="412" r="10" fill="#33566e"/>
+<path d="M405 446 q25 20 50 0" stroke="#33566e" stroke-width="7" fill="none" stroke-linecap="round"/>
+<circle cx="363" cy="438" r="13" fill="#f4b8c1" opacity="0.8"/>
+<circle cx="497" cy="438" r="13" fill="#f4b8c1" opacity="0.8"/>
+<ellipse cx="545" cy="535" rx="38" ry="22" fill="#f7f5ee" stroke="#b9b4a4" stroke-width="4"/>
+</g>
+<g fill="#ffffff"><circle cx="180" cy="120" r="6"/><circle cx="300" cy="80" r="5"/><circle cx="520" cy="130" r="6"/><circle cx="650" cy="90" r="5"/><circle cx="760" cy="160" r="6"/></g>
+</svg>
