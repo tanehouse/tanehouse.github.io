@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Noto Sans CJK JP">
+  <rect x="0" y="0" width="800" height="450" fill="#2e3a5c"/>
+  <g fill="#ffffff">
+    <circle cx="80" cy="60" r="3"/><circle cx="210" cy="40" r="2.5"/><circle cx="360" cy="70" r="3"/>
+    <circle cx="540" cy="45" r="2.5"/><circle cx="700" cy="80" r="3"/><circle cx="640" cy="35" r="2"/>
+    <circle cx="450" cy="110" r="2"/><circle cx="130" cy="120" r="2"/>
+  </g>
+  <circle cx="712" cy="66" r="30" fill="#f7e9b8"/>
+  <circle cx="700" cy="58" r="26" fill="#2e3a5c"/>
+  <!-- snowy ground -->
+  <path d="M0 348 Q220 326 440 346 Q640 364 800 342 L800 450 L0 450 Z" fill="#e8eef4"/>
+  <path d="M0 384 Q260 364 520 382 Q680 392 800 380 L800 450 L0 450 Z" fill="#d5e0ea"/>
+  <!-- house -->
+  <g>
+    <rect x="120" y="226" width="270" height="140" fill="#a8d8ea"/>
+    <polygon points="96,230 255,132 414,230" fill="#4a3b52"/>
+    <polygon points="96,230 255,132 414,230 388,230 255,156 122,230" fill="#ffffff"/>
+    <rect x="322" y="288" width="50" height="78" rx="4" fill="#7a4a35"/>
+    <circle cx="362" cy="328" r="4" fill="#f7e9b8"/>
+    <rect x="156" y="262" width="104" height="80" rx="6" fill="#ffd98a"/>
+    <rect x="156" y="262" width="104" height="80" rx="6" fill="none" stroke="#7a4a35" stroke-width="6"/>
+    <line x1="208" y1="262" x2="208" y2="342" stroke="#7a4a35" stroke-width="4"/>
+    <!-- Mike in window -->
+    <g>
+      <ellipse cx="208" cy="326" rx="25" ry="17" fill="#ffffff"/>
+      <circle cx="208" cy="305" r="15" fill="#ffffff"/>
+      <polygon points="192,299 192,283 204,293" fill="#ffffff"/>
+      <polygon points="224,299 224,283 212,293" fill="#ffffff"/>
+      <circle cx="200" cy="299" r="7" fill="#e8913a"/>
+      <ellipse cx="226" cy="330" rx="9" ry="7" fill="#444444"/>
+      <circle cx="202" cy="305" r="2.2" fill="#222222"/>
+      <circle cx="214" cy="305" r="2.2" fill="#222222"/>
+    </g>
+    <!-- eyes on wall, looking right at paper -->
+    <circle cx="286" cy="252" r="5" fill="#33566b"/>
+    <path d="M272 282 Q286 290 300 282" stroke="#33566b" stroke-width="4" fill="none" stroke-linecap="round"/>
+  </g>
+  <!-- paper with dotted source lines -->
+  <g>
+    <rect x="452" y="196" width="128" height="158" rx="8" fill="#fffdf4" stroke="#c9bfa8" stroke-width="4"/>
+    <g stroke="#8aa5b8" stroke-width="5" stroke-linecap="round">
+      <line x1="472" y1="228" x2="556" y2="228"/>
+      <line x1="472" y1="256" x2="540" y2="256"/>
+      <line x1="472" y1="284" x2="556" y2="284"/>
+      <line x1="472" y1="312" x2="516" y2="312"/>
+    </g>
+    <circle cx="556" cy="228" r="6" fill="#e8913a"/>
+    <circle cx="556" cy="284" r="6" fill="#7a9e7e"/>
+    <text x="516" y="342" font-size="17" fill="#7a6a4f" text-anchor="middle">出典へたどれる</text>
+  </g>
+  <!-- dotted lines to small source books -->
+  <g stroke="#f7e9b8" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round" fill="none">
+    <path d="M562 228 Q630 200 668 168"/>
+    <path d="M562 284 Q626 292 664 310"/>
+  </g>
+  <g>
+    <g transform="rotate(10 681 156)"><rect x="664" y="132" width="34" height="48" rx="4" fill="#b5651d"/><line x1="672" y1="132" x2="672" y2="180" stroke="#8a4a14" stroke-width="4"/></g>
+    <g transform="rotate(-8 677 316)"><rect x="660" y="292" width="34" height="48" rx="4" fill="#5b7a99"/><line x1="668" y1="292" x2="668" y2="340" stroke="#3f5a73" stroke-width="4"/></g>
+  </g>
+  <!-- compost frame with blue sheet, right foreground -->
+  <g>
+    <rect x="560" y="368" width="180" height="58" fill="#c9a86a"/>
+    <rect x="560" y="368" width="180" height="58" fill="none" stroke="#8a6a3f" stroke-width="5"/>
+    <path d="M552 372 Q650 338 748 372 L740 384 Q650 358 560 384 Z" fill="#4a7ba6"/>
+    <text x="650" y="442" font-size="16" fill="#5b6b73" text-anchor="middle">シートの下で待つ落ち葉</text>
+  </g>
+  <!-- small lantern light left -->
+  <g>
+    <circle cx="66" cy="316" r="26" fill="#ffd98a" opacity="0.35"/>
+    <rect x="54" y="300" width="24" height="32" rx="5" fill="#f4a259"/>
+    <line x1="66" y1="300" x2="66" y2="282" stroke="#7a4a35" stroke-width="4"/>
+  </g>
+</svg>
