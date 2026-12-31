@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620">
+<rect width="1000" height="620" fill="#dfeaf2"/>
+<g fill="#ffffff"><circle cx="90" cy="70" r="5"/><circle cx="250" cy="45" r="4"/><circle cx="520" cy="60" r="5"/><circle cx="760" cy="50" r="4"/><circle cx="920" cy="110" r="5"/><circle cx="150" cy="170" r="4"/><circle cx="880" cy="200" r="4"/></g>
+<path d="M0 400 L240 320 L470 395 L700 315 L1000 390 L1000 620 L0 620 Z" fill="#9db8c6"/>
+<rect y="460" width="1000" height="160" fill="#f4f8fa"/>
+<!-- glider with long wing -->
+<g>
+<path d="M120 210 L880 130 L895 148 L180 245 Z" fill="#ffffff" stroke="#b9cdd8" stroke-width="3"/>
+<path d="M430 205 Q560 175 640 195 Q660 215 620 228 Q500 245 445 228 Q420 218 430 205 Z" fill="#f2f7fa" stroke="#9db8c6" stroke-width="3"/>
+<path d="M500 192 Q545 178 585 190 Q575 205 535 207 Q505 205 500 192 Z" fill="#7fb6d9"/>
+<path d="M625 200 L700 160 L715 205 L650 220 Z" fill="#e8734a"/>
+<path d="M640 218 L705 245 L690 258 L625 232 Z" fill="#ffffff" stroke="#b9cdd8" stroke-width="3"/>
+</g>
+<!-- runway in snow -->
+<path d="M40 560 L700 500 L760 530 L120 600 Z" fill="#c8d6de"/>
+<g stroke="#ffffff" stroke-width="7" stroke-dasharray="34 26"><path d="M90 572 L720 512"/></g>
+<!-- hangar left -->
+<g>
+<path d="M70 470 L70 385 Q190 330 310 385 L310 470 Z" fill="#8fa9b8"/>
+<path d="M95 470 L95 400 Q190 360 285 400 L285 470 Z" fill="#6d8a9c"/>
+<text x="190" y="445" text-anchor="middle" font-family="Noto Sans CJK JP" font-size="28" fill="#ffffff">スカイパーク</text>
+</g>
+<!-- river curve -->
+<path d="M330 610 Q520 545 700 585 T1000 565" stroke="#7fb6d9" stroke-width="16" fill="none" stroke-linecap="round" opacity="0.75"/>
+<!-- house character right, looking up -->
+<g>
+<rect x="775" y="380" width="130" height="110" fill="#a8d4ea"/>
+<path d="M755 385 L840 310 L925 385 Z" fill="#4a7ba6"/>
+<rect x="820" y="450" width="40" height="40" fill="#7a5a3a"/>
+<circle cx="805" cy="410" r="7" fill="#33414c"/><circle cx="875" cy="410" r="7" fill="#33414c"/>
+<path d="M825 425 Q840 438 855 425" stroke="#33414c" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M775 450 L725 405 M905 450 L950 405" stroke="#7ab3d4" stroke-width="12" stroke-linecap="round"/>
+<path d="M805 490 L805 525 M875 490 L875 525" stroke="#7ab3d4" stroke-width="12" stroke-linecap="round"/>
+</g>
+<text x="500" y="90" text-anchor="middle" font-family="Noto Sans CJK JP" font-size="30" fill="#4a7ba6">エンジンのない翼</text>
+</svg>
