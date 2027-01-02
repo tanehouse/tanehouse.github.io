@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" font-family="Noto Sans CJK JP">
+<rect width="1000" height="620" fill="#dcecf5"/>
+<circle cx="880" cy="80" r="42" fill="#f7d774"/>
+<!-- distant hills patchwork snow -->
+<path d="M0 300 Q180 210 360 270 T720 250 T1000 290 V620 H0Z" fill="#ffffff"/>
+<path d="M0 340 Q220 270 430 320 T1000 330 V620 H0Z" fill="#eef4f8"/>
+<path d="M80 330 L300 300 L360 370 L120 400Z" fill="#dfe9ee"/>
+<path d="M620 300 L830 285 L900 360 L680 380Z" fill="#e6eef2"/>
+<g stroke="#9db4c0" stroke-width="3" fill="none"><path d="M620 300 L900 360 M680 380 L830 285" opacity="0"/><path d="M640 335 Q770 320 880 345"/></g>
+<!-- larch lines -->
+<g fill="#5b7a68"><path d="M120 300 l14-42 14 42Z"/><path d="M160 305 l12-36 12 36Z"/><path d="M800 285 l14-44 14 44Z"/><path d="M845 290 l12-36 12 36Z"/></g>
+<!-- blue pond right -->
+<ellipse cx="815" cy="470" rx="150" ry="58" fill="#35b6e8"/>
+<g stroke="#6b5a4a" stroke-width="6" stroke-linecap="round"><path d="M740 470 V405 M790 478 V395 M845 475 V410 M895 468 V420"/></g>
+<text x="815" y="545" text-anchor="middle" font-size="24" fill="#356">青い池</text>
+<!-- stone station left -->
+<g>
+<rect x="70" y="300" width="360" height="170" fill="#cfc8b8" stroke="#8a8272" stroke-width="4"/>
+<path d="M50 305 L250 215 L450 305Z" fill="#4a4a52"/>
+<rect x="225" y="238" width="50" height="34" fill="#f5f5f0" stroke="#666"/>
+<g stroke="#9a927f" stroke-width="3"><path d="M70 340 H430 M70 385 H430 M70 430 H430 M140 300 V470 M220 300 V470 M320 300 V470"/></g>
+<g fill="#eaf4fa" stroke="#667" stroke-width="3"><rect x="105" y="350" width="42" height="62"/><rect x="255" y="350" width="42" height="62"/><rect x="350" y="350" width="42" height="62"/></g>
+<rect x="175" y="390" width="46" height="80" fill="#7a5a3a"/>
+<text x="250" y="295" text-anchor="middle" font-size="28" font-weight="bold" fill="#fff">美瑛駅</text>
+</g>
+<!-- house character center front -->
+<g>
+<rect x="470" y="390" width="150" height="120" rx="10" fill="#a8d8ea" stroke="#4a7ba6" stroke-width="5"/>
+<path d="M450 395 L545 315 L640 395Z" fill="#e07a5f" stroke="#b5523c" stroke-width="5"/>
+<rect x="525" y="450" width="42" height="60" fill="#7a5a3a"/>
+<circle cx="510" cy="430" r="8" fill="#223"/><circle cx="585" cy="430" r="8" fill="#223"/>
+<path d="M530 445 Q548 458 566 445" fill="none" stroke="#223" stroke-width="4" stroke-linecap="round"/>
+<path d="M470 450 Q430 440 405 415" fill="none" stroke="#4a7ba6" stroke-width="9" stroke-linecap="round"/>
+<path d="M620 450 Q655 465 675 490" fill="none" stroke="#4a7ba6" stroke-width="9" stroke-linecap="round"/>
+</g>
+<text x="500" y="580" text-anchor="middle" font-size="30" font-weight="bold" fill="#356">丘そのもので建てた駅</text>
+</svg>
