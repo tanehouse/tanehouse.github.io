@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560">
+<rect width="1000" height="560" fill="#eaf3f8"/>
+<circle cx="110" cy="90" r="42" fill="#f4a259"/>
+<polygon points="0,350 300,225 600,350" fill="#dfe9ee"/>
+<polygon points="380,350 700,215 1000,350" fill="#cfdde6"/>
+<rect y="425" width="1000" height="135" fill="#ffffff"/>
+<!-- blue pond, right foreground -->
+<ellipse cx="815" cy="492" rx="150" ry="34" fill="#7fc4de"/>
+<ellipse cx="815" cy="486" rx="118" ry="24" fill="#a8dcef"/>
+<g stroke="#5b8db8" stroke-width="4" stroke-linecap="round">
+<line x1="745" y1="488" x2="790" y2="488"/><line x1="830" y1="500" x2="885" y2="500"/>
+</g>
+<!-- stone station, right -->
+<g>
+<rect x="585" y="300" width="300" height="150" fill="#b9b3a8" stroke="#8d867b" stroke-width="6"/>
+<g stroke="#8d867b" stroke-width="4">
+<line x1="585" y1="338" x2="885" y2="338"/><line x1="585" y1="376" x2="885" y2="376"/><line x1="585" y1="414" x2="885" y2="414"/>
+<line x1="660" y1="300" x2="660" y2="338"/><line x1="745" y1="300" x2="745" y2="338"/><line x1="820" y1="300" x2="820" y2="338"/>
+<line x1="620" y1="338" x2="620" y2="376"/><line x1="705" y1="338" x2="705" y2="376"/><line x1="790" y1="338" x2="790" y2="376"/>
+<line x1="660" y1="376" x2="660" y2="414"/><line x1="745" y1="376" x2="745" y2="414"/><line x1="820" y1="376" x2="820" y2="414"/>
+</g>
+<polygon points="565,302 735,238 905,302" fill="#6d7c85"/>
+<rect x="565" y="288" width="340" height="16" fill="#ffffff"/>
+<rect x="700" y="380" width="70" height="70" fill="#5d4a3a"/>
+<rect x="612" y="348" width="52" height="44" fill="#fff7d6" stroke="#8d867b" stroke-width="4"/>
+<rect x="806" y="348" width="52" height="44" fill="#fff7d6" stroke="#8d867b" stroke-width="4"/>
+<rect x="678" y="316" width="114" height="34" fill="#ffffff" stroke="#8d867b" stroke-width="3"/>
+<text x="735" y="341" font-family="Noto Sans CJK JP" font-size="24" font-weight="bold" fill="#4a4a4a" text-anchor="middle">美瑛駅</text>
+</g>
+<!-- house, left -->
+<polygon points="60,310 255,195 450,310" fill="#8a5a44"/>
+<polygon points="60,310 255,195 450,310 425,310 255,215 85,310" fill="#ffffff"/>
+<rect x="105" y="305" width="300" height="160" fill="#a8d8ea" stroke="#5b8db8" stroke-width="6"/>
+<rect x="222" y="375" width="64" height="90" fill="#7a4a35"/>
+<circle cx="274" cy="423" r="6" fill="#f7d774"/>
+<rect x="135" y="335" width="78" height="70" fill="#fff7d6" stroke="#5b8db8" stroke-width="5"/>
+<circle cx="174" cy="374" r="22" fill="#ffffff"/>
+<polygon points="157,359 162,341 175,353" fill="#ffffff"/>
+<polygon points="191,359 186,341 173,353" fill="#ffffff"/>
+<path d="M153 364 a22 22 0 0 1 19 -10 l-3 15 z" fill="#e08a3c"/>
+<circle cx="166" cy="374" r="3" fill="#333"/><circle cx="183" cy="374" r="3" fill="#333"/>
+<path d="M170 384 q4 4 8 0" stroke="#333" fill="none" stroke-width="3"/>
+<rect x="322" y="335" width="56" height="70" fill="#fff7d6" stroke="#5b8db8" stroke-width="5"/>
+<line x1="350" y1="335" x2="350" y2="405" stroke="#5b8db8" stroke-width="4"/>
+<!-- snow dots -->
+<g fill="#ffffff">
+<circle cx="480" cy="110" r="6"/><circle cx="560" cy="160" r="5"/><circle cx="650" cy="95" r="6"/>
+<circle cx="760" cy="150" r="5"/><circle cx="880" cy="105" r="6"/><circle cx="940" cy="180" r="5"/>
+<circle cx="500" cy="230" r="5"/><circle cx="330" cy="120" r="5"/>
+</g>
+<text x="255" y="150" font-family="Noto Sans CJK JP" font-size="32" font-weight="bold" fill="#8a5a44" text-anchor="middle">1月2日 美瑛</text>
+</svg>
